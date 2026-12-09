@@ -14,7 +14,7 @@
         "Highlight verses in five colors, write notes, and find passages by keyword, by reference like John 3:16, or by meaning with Smart search. On devices with Apple Intelligence, a study chat answers questions about a passage and suggests related verses. All of it, including the AI, runs on your device."
       ],
       "accent": "mint",
-      "status": "coming-soon",
+      "status": "available",
       "version": "1.0",
       "category": "Reference",
       "platforms": [
@@ -64,7 +64,9 @@
         }
       ],
       "supportEmail": "elitegentro@gmail.com",
-      "links": {},
+      "links": {
+        "appStore": "https://apps.apple.com/mx/app/frible-offline-bible/id6819713994?l=en-GB"
+      },
       "privacy": {
         "updated": "2026-10-06",
         "summary": [
@@ -455,7 +457,7 @@
         "Tap a nearby player to invite them, pick a game in the lobby, tap Ready and play. If a device drops out for a moment, it reconnects and the game carries on where it left off, and a rematch is one tap away."
       ],
       "accent": "mint",
-      "status": "coming-soon",
+      "status": "available",
       "version": "1.0",
       "category": "Games",
       "platforms": [
@@ -510,7 +512,9 @@
         }
       ],
       "supportEmail": "elitegentro@gmail.com",
-      "links": {},
+      "links": {
+        "appStore": "https://apps.apple.com/mx/app/offlineplays-local-games/id6830915909?l=en-GB"
+      },
       "privacy": {
         "updated": "2026-11-04",
         "summary": [
@@ -668,6 +672,261 @@
       ],
       "languages": [
         "English"
+      ]
+    },
+    {
+      "slug": "isellsomething",
+      "name": "I Sell Something",
+      "tagline": "Know what every unit costs. Recipes, orders, stock and profit, all offline.",
+      "description": [
+        "I Sell Something is for people who make things and sell them: bakers, cooks, candle makers, crafters. Record what you buy and what you make, and the app works out what every unit really costs, which orders still need work and what you actually earn.",
+        "There is no account, no ads and no analytics. Everything stays on your iPhone and works offline. Apple Maps, for address search and road distances, is optional and off until you turn it on."
+      ],
+      "accent": "sky",
+      "status": "coming-soon",
+      "version": "1.0",
+      "category": "Business",
+      "languages": [
+        "English",
+        "Spanish"
+      ],
+      "platforms": [
+        {
+          "device": "iphone",
+          "requires": "iOS 26.0 or later"
+        }
+      ],
+      "features": [
+        "A Today screen with what’s due, what to make for it and who still owes you, plus an optional daily briefing notification",
+        "Orders from Pending to Ready to Delivered, with packs such as “Box of 6”, payments, due times and delivery addresses",
+        "Recipes made of ingredients, other products or both, and batches that update your stock and costs on their own",
+        "Purchases that keep the price you paid, so your costs follow real prices",
+        "Pricing that shows what one unit costs and the margin of every pack as you set its price",
+        "Insights with sales, cost, profit and margin by week or month, and your best sellers by profit",
+        "Shipping estimates from your own rate, measured in a straight line on your iPhone or by road with Apple Maps",
+        "Backup files you can export and import whenever you like"
+      ],
+      "icon": "/apps/isellsomething/icon.png",
+      "screenshots": [
+        {
+          "src": "/apps/isellsomething/screenshots/01.png",
+          "caption": "Unit costs",
+          "alt": "I Sell Something screenshot: a chocolate chip cookie product with its estimated cost per unit and a Box of 6 at $14.00, under the headline “Know what every unit costs.”"
+        },
+        {
+          "src": "/apps/isellsomething/screenshots/02.png",
+          "caption": "Today",
+          "alt": "I Sell Something screenshot: the Today screen with what to make and orders to deliver, under the headline “Start the day knowing what to make.”"
+        },
+        {
+          "src": "/apps/isellsomething/screenshots/03.png",
+          "caption": "Orders",
+          "alt": "I Sell Something screenshot: the Orders list and an order ready to deliver, under the headline “Every order, from pending to delivered.”"
+        },
+        {
+          "src": "/apps/isellsomething/screenshots/04.png",
+          "caption": "Batches",
+          "alt": "I Sell Something screenshot: the Make Batch sheet taking ingredients from stock, under the headline “Make a batch. Stock follows.”"
+        },
+        {
+          "src": "/apps/isellsomething/screenshots/05.png",
+          "caption": "Purchases",
+          "alt": "I Sell Something screenshot: an ingredient’s stock history with purchases and batches, under the headline “Every purchase keeps the price you paid.”"
+        },
+        {
+          "src": "/apps/isellsomething/screenshots/06.png",
+          "caption": "Pricing",
+          "alt": "I Sell Something screenshot: the Pricing screen with the cost and margin of each pack, under the headline “Price with your margin in view.”"
+        },
+        {
+          "src": "/apps/isellsomething/screenshots/07.png",
+          "caption": "Insights",
+          "alt": "I Sell Something screenshot: weekly sales, profit and margin in Insights, under the headline “See what you really earn.”"
+        },
+        {
+          "src": "/apps/isellsomething/screenshots/08.png",
+          "caption": "Private by design",
+          "alt": "I Sell Something screenshot: works offline, no account, your data stays on your iPhone and no ads, under the headline “Your business. Your iPhone.”"
+        }
+      ],
+      "supportEmail": "elitegentro@gmail.com",
+      "links": {},
+      "privacy": {
+        "updated": "2026-12-09",
+        "summary": [
+          "I Sell Something doesn’t collect any data. There are no accounts, servers, ads or analytics.",
+          "Your products, ingredients, orders and customers are stored only on your iPhone.",
+          "Apple Maps is off until you turn it on. While it’s on, Apple receives the addresses you search and the places you measure between. While it’s off, the app makes no network requests.",
+          "Your location is read only when you tap Use Current Location, and it never leaves your iPhone unless Apple Maps measures a road distance from it.",
+          "If you email me, you choose what to send."
+        ],
+        "glance": [
+          {
+            "label": "Data collected",
+            "value": "None"
+          },
+          {
+            "label": "Tracking",
+            "value": "None"
+          },
+          {
+            "label": "Shared with",
+            "value": "Apple, only if you turn on Apple Maps"
+          },
+          {
+            "label": "Account",
+            "value": "Not needed"
+          },
+          {
+            "label": "Internet",
+            "value": "Only for Apple Maps, off by default"
+          }
+        ],
+        "sections": [
+          {
+            "id": "who",
+            "title": "Who this policy is from",
+            "paragraphs": [
+              "I Sell Something is made by GenarApps, an independent developer. This policy explains what happens to your information when you use I Sell Something on iPhone. “I” in this policy means the developer."
+            ]
+          },
+          {
+            "id": "information-collected",
+            "title": "Information I collect",
+            "paragraphs": [
+              "None. I Sell Something has no accounts and no servers, and it contains no analytics, advertising or crash-reporting tools. Nothing you record in it is sent to me, unless you choose to email me (see Contacting me).",
+              "If you’ve turned on Share With App Developers in your device’s Analytics settings, Apple may share anonymous crash reports with me. Apple handles that under its own privacy policy, and you can turn it off at any time."
+            ]
+          },
+          {
+            "id": "on-your-device",
+            "title": "What stays on your device",
+            "paragraphs": [
+              "Everything you record is stored in the app on your iPhone:"
+            ],
+            "items": [
+              "Your ingredients, preparations, products, recipes, notes, purchases, batches and stock counts.",
+              "Your orders, with their packs, payments, due dates, delivery addresses, locations, distances and shipping.",
+              "Your customers: the name, phone number and notes you type for each one.",
+              "Your origins (the places you ship from) and their locations.",
+              "Your settings, such as currency, units, margin, shipping rate, costs and briefing."
+            ]
+          },
+          {
+            "id": "customers",
+            "title": "Your customers’ information",
+            "paragraphs": [
+              "Customer names, phone numbers, notes and delivery addresses are information about other people. I Sell Something keeps them on your iPhone only, and never contacts your customers or shares their details. Please record only what you need to fill their orders."
+            ]
+          },
+          {
+            "id": "backups",
+            "title": "Backups",
+            "paragraphs": [
+              "Your data is included in your iPhone’s own backups (for example iCloud Backup, if you have it turned on, or a backup to your computer), which Apple handles under its own privacy policy. I Sell Something doesn’t sync it anywhere else.",
+              "Export Backup in Settings › Backup makes a file with all your data, and you choose where to save it. Before Import Backup replaces your data, the app saves a copy of your current data in its own folder, which the Files app shows under “I Sell”. Keep backup files somewhere you trust, since they contain your customers’ information."
+            ]
+          },
+          {
+            "id": "apple-maps",
+            "title": "Apple Maps",
+            "paragraphs": [
+              "Apple Maps is an optional feature, off until you turn it on in Settings › Additional Capabilities, in the welcome steps or on the Maps and Location screen. While it’s off, I Sell Something makes no network requests at all and distances are measured in a straight line on your iPhone.",
+              "While it’s on, these requests go to Apple, with no account and nothing that names you:"
+            ],
+            "items": [
+              "The text you type in an address field, to suggest addresses.",
+              "The area of the map you look at when you place a pin.",
+              "The two locations of each road distance: the origin and the order’s delivery location."
+            ]
+          },
+          {
+            "id": "location",
+            "title": "Your location",
+            "paragraphs": [
+              "I Sell Something reads your location only when you tap Use Current Location, to set where an order goes or where you ship from. It takes one reading, stores it as that address’s location, and doesn’t track you. Reading your location needs no internet connection."
+            ]
+          },
+          {
+            "id": "notifications",
+            "title": "Notifications",
+            "paragraphs": [
+              "The daily briefing is a local notification that your iPhone schedules and shows. It doesn’t use push notifications or the internet."
+            ]
+          },
+          {
+            "id": "permissions",
+            "title": "Permissions",
+            "paragraphs": [
+              "I Sell Something asks for each permission when it first needs it, never at launch. You can change them in your iPhone’s Settings at any time, and the app works without them."
+            ],
+            "items": [
+              "Location (While Using the App): asked the first time you tap Use Current Location or Allow Location Access.",
+              "Notifications: asked the first time you turn on the daily briefing."
+            ]
+          },
+          {
+            "id": "sharing",
+            "title": "Sharing",
+            "paragraphs": [
+              "I Sell Something never shares anything on its own. When you export a backup, you decide where the file goes. Copy puts a delivery address on your clipboard, and Open in Maps hands an order’s location or address to Apple’s Maps app, and only when you tap them."
+            ]
+          },
+          {
+            "id": "deleting",
+            "title": "Deleting your data",
+            "paragraphs": [
+              "You can delete or archive any ingredient, product, order or customer in the app. To erase everything, delete the I Sell Something app: that removes its data and the copies it saved before an import. Backup files you exported and saved elsewhere stay until you delete them, and your device backups follow Apple’s rules."
+            ]
+          },
+          {
+            "id": "contact",
+            "title": "Contacting me",
+            "paragraphs": [
+              "If you email me for support, I use your email only to answer you and to fix problems in I Sell Something, and I don’t sell or share it. Please don’t send a backup file unless I ask for one, since it contains your customers’ information. To have our emails deleted, ask me at the same address."
+            ]
+          },
+          {
+            "id": "children",
+            "title": "Children",
+            "paragraphs": [
+              "I Sell Something doesn’t collect personal information from anyone, including children under 13."
+            ]
+          },
+          {
+            "id": "changes",
+            "title": "Changes to this policy",
+            "paragraphs": [
+              "If a future version handles your information differently, I’ll update this page and the date at the top before that version is released."
+            ]
+          }
+        ]
+      },
+      "faq": [
+        {
+          "question": "Does I Sell Something need the internet?",
+          "answer": "No. Everything works offline. The only feature that uses the internet is Apple Maps, which is off until you turn it on in Settings › Additional Capabilities."
+        },
+        {
+          "question": "How does the app work out what a unit costs?",
+          "answer": "Each batch takes its ingredients from your stock at the prices you paid for them, so the cost of a unit follows your real purchases. Labor and overhead can be added in Settings › Advanced Costs."
+        },
+        {
+          "question": "Can I use it for things other than food?",
+          "answer": "Yes. Ingredients, recipes and batches work for anything you make, such as candles, soap or crafts. You can sell by the piece, by weight or by volume."
+        },
+        {
+          "question": "How do I move my data to a new iPhone?",
+          "answer": "Restoring an iCloud or computer backup brings it along. You can also use Export Backup in Settings › Backup, then open the file on the new iPhone and import it."
+        },
+        {
+          "question": "How are distances measured without Apple Maps?",
+          "answer": "In a straight line between the origin and the delivery location, on your iPhone. Roads are usually longer. With Apple Maps on, distances are measured by road."
+        },
+        {
+          "question": "Why didn’t I get my daily briefing?",
+          "answer": "Check that notifications are allowed for I Sell in iOS Settings. Briefings are scheduled a couple of weeks ahead, so open the app now and then to keep them coming."
+        }
       ]
     }
   ]

@@ -31,6 +31,7 @@ describe('home page', () => {
       '/apps/frible',
       '/apps/medically',
       '/apps/offlineplays',
+      '/apps/isellsomething',
     ])
     expect(screen.getAllByText('elitegentro@gmail.com').length).toBeGreaterThan(0)
     expect(document.title).toBe('GenarApps · Small apps, straight answers')

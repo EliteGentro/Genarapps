@@ -41,7 +41,7 @@ function errorFor(value: unknown): string {
 describe('parseCatalog', () => {
   it('accepts the apps.json that ships with the site', () => {
     const result = parseCatalog(JSON.parse(shippedCatalog))
-    expect(result.apps.map((app) => app.slug)).toEqual(['frible', 'medically', 'offlineplays'])
+    expect(result.apps.map((app) => app.slug)).toEqual(['frible', 'medically', 'offlineplays', 'isellsomething'])
     for (const app of result.apps) {
       expect(app.supportEmail).toBe('elitegentro@gmail.com')
       expect(app.privacy.sections.length).toBeGreaterThan(3)
