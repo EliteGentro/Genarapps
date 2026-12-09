@@ -451,10 +451,10 @@
     {
       "slug": "offlineplays",
       "name": "OfflinePlays",
-      "tagline": "Play games with people nearby. No internet needed.",
+      "tagline": "Board games, card games and puzzles. Play together nearby, no internet needed.",
       "description": [
         "OfflinePlays turns the iPhones and iPads around you into a game table. Devices connect directly to each other over Wi-Fi and Bluetooth, so you can play together on a plane, at camp or anywhere without a signal. There are no accounts, servers or ads.",
-        "Tap a nearby player to invite them, pick a game in the lobby, tap Ready and play. If a device drops out for a moment, it reconnects and the game carries on where it left off, and a rematch is one tap away."
+        "Tap a nearby player to invite them, pick a game in the lobby, tap Ready and play: one on one, or the whole table at once. On your own, the Play solo shelf has puzzles and card games at three levels, with no connection at all."
       ],
       "accent": "mint",
       "status": "available",
@@ -471,44 +471,55 @@
         }
       ],
       "features": [
-        "A Nearby screen that finds players and sends invites they can accept or decline",
-        "A lobby for up to 8 people with ready checks, a game gallery and a win, tie and loss record for the session",
-        "A gallery of games: classics such as Chess, Checkers and Mancala, originals like Fleet Hunt, and a Shared Canvas to draw on together",
-        "Automatic reconnection, so a dropped device picks up where it left off",
-        "One-tap rematches, with someone else moving first",
-        "A profile with your nickname and your record in every game, kept on your device"
+        "Board games and card games to play face to face, such as Chess, Checkers, Backgammon, Mancala and Four in a Row, plus originals like Fleet Hunt",
+        "Group games for the whole table, such as Parchisi for up to 4 and card games for more, in a lobby of up to 8 people",
+        "Play solo: Solitaire, Spider Solitaire, Minesweeper and Sudoku at Beginner, Intermediate and Expert, saved as you go",
+        "Rules variants to pick before you start, such as Chess960 and flying kings",
+        "A Nearby screen that finds players and sends invites they can accept or decline, with automatic reconnection if a device drops out",
+        "One-tap rematches, a win, tie and loss record for the session, and your stats in every game on your profile",
+        "A Shared Canvas to draw on together"
       ],
       "icon": "/apps/offlineplays/icon.png",
       "screenshots": [
         {
           "src": "/apps/offlineplays/screenshots/01.png",
-          "caption": "Play nearby",
-          "alt": "OfflinePlays screenshot: the Nearby list and an invitation from Alex to play Chess, under the headline “Game night, anywhere.”"
+          "caption": "Game night",
+          "alt": "OfflinePlays screenshot: the Nearby screen and the game gallery, under the headline “Game night, all in one app.”"
         },
         {
           "src": "/apps/offlineplays/screenshots/02.png",
-          "caption": "Lobby",
-          "alt": "OfflinePlays screenshot: a lobby of three players and the game gallery, under the headline “Invite friends. Pick a game.”"
+          "caption": "1 vs 1",
+          "alt": "OfflinePlays screenshot: Chess and Backgammon in progress between Alex and Riley, under the headline “Challenge friends and family.”"
         },
         {
           "src": "/apps/offlineplays/screenshots/03.png",
-          "caption": "Play together",
-          "alt": "OfflinePlays screenshot: a game of chess in progress between Alex and Riley, under the headline “Same room, same game.”"
+          "caption": "Play in groups",
+          "alt": "OfflinePlays screenshot: a four-player game of Parchisi, under the headline “Bring the whole table.”"
         },
         {
           "src": "/apps/offlineplays/screenshots/04.png",
-          "caption": "Stays connected",
-          "alt": "OfflinePlays screenshot: a Fleet Hunt game waiting for Riley to reconnect, under the headline “Dropped out? Pick up again.”"
+          "caption": "Solo games",
+          "alt": "OfflinePlays screenshot: Solitaire, Minesweeper and Sudoku, under the headline “Just you? Deal yourself in.”"
         },
         {
           "src": "/apps/offlineplays/screenshots/05.png",
-          "caption": "Rematch",
-          "alt": "OfflinePlays screenshot: a won game of Four in a Row with the Rematch button, under the headline “One more? One tap.”"
+          "caption": "Your rules",
+          "alt": "OfflinePlays screenshot: the rules picker with Chess960 and Spider Solitaire, under the headline “Your favorite games, your way.”"
         },
         {
           "src": "/apps/offlineplays/screenshots/06.png",
-          "caption": "Shared Canvas",
-          "alt": "OfflinePlays screenshot: three players drawing together on the Shared Canvas, under the headline “Draw together, live.”"
+          "caption": "Play nearby",
+          "alt": "OfflinePlays screenshot: nearby players and an invitation from Alex to play Backgammon, under the headline “No internet? No problem.”"
+        },
+        {
+          "src": "/apps/offlineplays/screenshots/07.png",
+          "caption": "Rematch",
+          "alt": "OfflinePlays screenshot: a won game of Four in a Row with the Rematch button and the profile’s record, under the headline “One more? One tap.”"
+        },
+        {
+          "src": "/apps/offlineplays/screenshots/08.png",
+          "caption": "No ads",
+          "alt": "OfflinePlays screenshot: no ads, no internet, no account and no tracking, under the headline “No ads. Just play.”"
         }
       ],
       "supportEmail": "elitegentro@gmail.com",
@@ -516,12 +527,12 @@
         "appStore": "https://apps.apple.com/mx/app/offlineplays-local-games/id6830915909?l=en-GB"
       },
       "privacy": {
-        "updated": "2026-11-04",
+        "updated": "2026-12-09",
         "summary": [
           "OfflinePlays doesn’t collect any data. There are no accounts, servers, ads or analytics.",
           "Games are played directly between nearby devices over Wi-Fi or Bluetooth, and the connection is always encrypted.",
           "Players you connect with see your nickname, your moves and anything you draw or share on the canvas.",
-          "Your profile and stats are stored only on your device.",
+          "Your profile, stats and solo games are stored only on your device.",
           "If you email me, you choose what to send."
         ],
         "glance": [
@@ -569,6 +580,7 @@
               "Your nickname. Until you change it, it’s your device type plus four random characters, like “iPhone 1A2B”.",
               "A random player ID that identifies you to nearby players, and the name your device uses to announce itself to them.",
               "Your stats: wins, losses, draws and totals for each game, and a short record of each finished match (the game, the result and the date).",
+              "Your solo games: the game in progress at each level, so you can pick it up again, and your results, best times and hints used.",
               "Whether you’ve seen the welcome screen."
             ]
           },
@@ -617,7 +629,7 @@
             "id": "deleting",
             "title": "Deleting your data",
             "paragraphs": [
-              "There isn’t a reset button in the app yet. To erase your nickname, player ID and stats, delete the OfflinePlays app. Other players keep their own stats on their own devices."
+              "There isn’t a reset button in the app yet. To erase your nickname, player ID, stats and solo games, delete the OfflinePlays app. Other players keep their own stats on their own devices."
             ]
           },
           {
@@ -655,7 +667,11 @@
         },
         {
           "question": "How many people can play?",
-          "answer": "Up to 8 people can join a lobby. The game gallery shows how many players each game seats, and the Shared Canvas works for everyone in the lobby."
+          "answer": "Up to 8 people can join a lobby. The game gallery shows how many players each game seats: one on one for games like Chess, up to 4 for Parchisi, and more for card games and the Shared Canvas."
+        },
+        {
+          "question": "Can I play on my own?",
+          "answer": "Yes. The Play solo shelf on the home screen has Solitaire, Spider Solitaire, Minesweeper and Sudoku at three levels. They run on your device alone, with no lobby or connection, and a game in progress is saved so you can come back to it."
         },
         {
           "question": "What happens if the connection drops?",
@@ -667,7 +683,7 @@
         },
         {
           "question": "How do I reset my stats?",
-          "answer": "There isn’t a reset button yet. Deleting the app erases your stats, nickname and player ID."
+          "answer": "There isn’t a reset button yet. Deleting the app erases your stats, solo games, nickname and player ID."
         }
       ],
       "languages": [
