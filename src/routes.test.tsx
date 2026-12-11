@@ -1,14 +1,19 @@
-import { render, screen, within } from '@testing-library/react'
+import { cleanup, render, screen, within } from '@testing-library/react'
 import userEvent from '@testing-library/user-event'
 import { RouterProvider, createMemoryRouter } from 'react-router'
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest'
+import shippedTranslation from '../public/apps.es.json?raw'
 import shippedCatalog from '../public/apps.json?raw'
 import { routes } from './routes'
 
-function respondWith(body: string, status = 200) {
+/** Serves `body` as apps.json and `spanish` as apps.es.json. */
+function respondWith(body: string, status = 200, spanish = shippedTranslation) {
   vi.stubGlobal(
     'fetch',
-    vi.fn(async () => new Response(body, { status, headers: { 'Content-Type': 'application/json' } })),
+    vi.fn(async (url: string) => {
+      const text = String(url).endsWith('apps.es.json') ? spanish : body
+      return new Response(text, { status, headers: { 'Content-Type': 'application/json' } })
+    }),
   )
 }
 
@@ -121,9 +126,82 @@ describe('catalog errors', () => {
     expect(screen.getByText('In public/apps.json: apps[0].slug must be a non-empty string.')).toBeInTheDocument()
   })
 
+  it('names apps.es.json when the Spanish file is invalid', async () => {
+    respondWith(shippedCatalog, 200, JSON.stringify({ site: { responseTime: 'unos días' }, apps: [{ slug: 'nope' }] }))
+    renderAt('/es')
+    expect(await screen.findByRole('heading', { name: 'La lista de apps tiene un error' })).toBeInTheDocument()
+    expect(screen.getByText('En public/apps.es.json: apps[0].slug "nope" is not an app in apps.json.')).toBeInTheDocument()
+  })
+
   it('explains when apps.json cannot be downloaded', async () => {
     respondWith('Not found', 404)
     renderAt('/')
     expect(await screen.findByText('The app list could not be downloaded (HTTP 404).')).toBeInTheDocument()
+  })
+})
+
+describe('Spanish pages', () => {
+  it('shows the catalog in Spanish under /es, with links that stay in Spanish', async () => {
+    renderAt('/es')
+    expect(await screen.findByRole('heading', { level: 1, name: 'Apps pequeñas, respuestas claras.' })).toBeInTheDocument()
+    const list = screen.getByRole('heading', { name: 'Todas las apps' }).closest('section')!
+    expect(within(list).getAllByRole('link').map((link) => link.getAttribute('href'))).toEqual([
+      '/es/apps/frible',
+      '/es/apps/medically',
+      '/es/apps/offlineplays',
+      '/es/apps/isellsomething',
+    ])
+    expect(document.documentElement.lang).toBe('es')
+    expect(document.title).toBe('GenarApps · Apps pequeñas, respuestas claras')
+    expect(screen.getByRole('link', { name: 'View this page in English' })).toHaveAttribute('href', '/')
+  })
+
+  it('switches the same page between English and Spanish', async () => {
+    const user = userEvent.setup()
+    renderAt('/apps/medically')
+    expect(await screen.findByRole('heading', { level: 1, name: 'Medically' })).toBeInTheDocument()
+    expect(document.documentElement.lang).toBe('en')
+
+    await user.click(screen.getByRole('link', { name: 'Ver esta página en español' }))
+    expect(await screen.findByRole('heading', { name: 'Privacidad en resumen' })).toBeInTheDocument()
+    expect(screen.getByText('Inglés, Español')).toBeInTheDocument()
+    expect(screen.getByRole('link', { name: 'Obtener soporte' })).toHaveAttribute('href', '/es/apps/medically/support')
+    expect(document.documentElement.lang).toBe('es')
+
+    await user.click(screen.getByRole('link', { name: 'View this page in English' }))
+    expect(await screen.findByRole('heading', { name: 'Privacy at a glance' })).toBeInTheDocument()
+  })
+
+  it('renders the Spanish privacy policy with a Spanish date', async () => {
+    renderAt('/es/apps/offlineplays/privacy')
+    expect(
+      await screen.findByRole('heading', { level: 1, name: 'Política de privacidad de OfflinePlays' }),
+    ).toBeInTheDocument()
+    expect(screen.getByText('9 de diciembre de 2026')).toHaveAttribute('datetime', '2026-12-09')
+    const toc = screen.getByRole('navigation', { name: 'En esta página' })
+    expect(within(toc).getByRole('link', { name: 'Contacto' })).toHaveAttribute('href', '#contact')
+  })
+
+  it('builds the support email in Spanish', async () => {
+    const user = userEvent.setup()
+    renderAt('/es/apps/frible/support')
+    expect(await screen.findByRole('heading', { level: 1, name: 'Soporte de Frible' })).toBeInTheDocument()
+    await user.type(screen.getByLabelText('Dispositivo'), 'iPhone 16')
+    await user.type(screen.getByLabelText('Mensaje'), 'El widget está en blanco')
+    const mailLink = within(screen.getByRole('button', { name: 'Copiar mensaje' }).closest('form')!).getByRole('link', {
+      name: 'Abrir en la app de correo',
+    })
+    const href = decodeURIComponent(mailLink.getAttribute('href')!)
+    expect(href).toContain('subject=[Frible] Reporte de error')
+    expect(href).toContain('Dispositivo: iPhone 16')
+    expect(screen.getByText(/Para: elitegentro@gmail.com/)).toBeInTheDocument()
+  })
+
+  it('renders the Spanish not-found page and website privacy notice', async () => {
+    renderAt('/es/nope')
+    expect(await screen.findByRole('heading', { level: 1, name: 'Falta este panel' })).toBeInTheDocument()
+    cleanup()
+    renderAt('/es/privacy')
+    expect(await screen.findByRole('heading', { level: 1, name: 'Privacidad del sitio' })).toBeInTheDocument()
   })
 })

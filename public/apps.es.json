@@ -1,0 +1,889 @@
+{
+  "site": {
+    "responseTime": "unos días"
+  },
+  "apps": [
+    {
+      "slug": "frible",
+      "tagline": "Lee, busca y estudia la Biblia, todo sin conexión.",
+      "description": [
+        "Frible es una app de la Biblia que funciona sin conexión a internet. La Biblia Douay-Rheims completa (revisión de Challoner, edición de 1899), una traducción de dominio público, está en tu dispositivo desde la primera vez que la abres.",
+        "Resalta versículos en cinco colores, escribe notas y encuentra pasajes por palabra clave, por referencia como Juan 3:16 o por significado con la búsqueda inteligente (Smart search). En dispositivos con Apple Intelligence, un chat de estudio responde preguntas sobre un pasaje y sugiere versículos relacionados. Todo, incluida la IA, funciona en tu dispositivo."
+      ],
+      "category": "Consulta",
+      "platforms": [
+        {
+          "device": "iphone",
+          "requires": "iOS 26.0 o posterior"
+        },
+        {
+          "device": "ipad",
+          "requires": "iPadOS 26.0 o posterior"
+        }
+      ],
+      "features": [
+        "Un lector con fuente, tamaño de texto, espaciado, ancho y colores ajustables, y las notas del obispo Challoner si las quieres",
+        "Resaltados en cinco colores, con notas que puedes filtrar en una sola lista",
+        "Búsqueda normal por palabra clave o referencia, y búsqueda inteligente por significado",
+        "Un chat de estudio con pasajes relacionados, que usa Apple Intelligence en tu dispositivo",
+        "Modo de escucha, que lee los capítulos en voz alta versículo por versículo",
+        "Un widget Daily Verse (versículo del día) en tres tamaños con racha de días, y recordatorios diarios opcionales"
+      ],
+      "screenshots": [
+        {
+          "caption": "Lector",
+          "alt": "Captura de pantalla de Frible: Génesis 1 abierto en el lector, bajo el titular “The whole Bible, beautifully set.”"
+        },
+        {
+          "caption": "Resaltados",
+          "alt": "Captura de pantalla de Frible: versículos resaltados en color y la lista de notas, bajo el titular “Mark the verses that speak to you.”"
+        },
+        {
+          "caption": "Búsqueda inteligente",
+          "alt": "Captura de pantalla de Frible: resultados de la búsqueda inteligente para “peace when I’m anxious”, encabezados por Juan 16:33, bajo el titular “Search by meaning, not just words.”"
+        },
+        {
+          "caption": "Chat de estudio",
+          "alt": "Captura de pantalla de Frible: el chat de estudio respondiendo “What does the Bible say about forgiveness?” con pasajes relacionados, bajo el titular “Ask anything. Find it in Scripture.”"
+        },
+        {
+          "caption": "Versículo del día",
+          "alt": "Captura de pantalla de Frible: widgets Daily Verse en dos tamaños en la pantalla de inicio con una racha de 12 días, bajo el titular “A verse a day, on your Home Screen.”"
+        }
+      ],
+      "privacy": {
+        "updated": "2026-10-06",
+        "summary": [
+          "Frible no recopila ningún dato. No puedo ver lo que lees, resaltas o preguntas.",
+          "Tus resaltados, notas y ajustes se guardan solo en tu dispositivo.",
+          "La búsqueda y el chat de estudio funcionan en tu dispositivo. Frible no hace solicitudes de red.",
+          "No hay cuentas, anuncios, análisis ni rastreo.",
+          "Si me escribes un correo, por ejemplo para reportar una respuesta del chat, tú eliges qué enviar."
+        ],
+        "glance": [
+          {
+            "label": "Datos recopilados",
+            "value": "Ninguno"
+          },
+          {
+            "label": "Rastreo",
+            "value": "Ninguno"
+          },
+          {
+            "label": "Dónde están los datos",
+            "value": "Solo en tu dispositivo"
+          },
+          {
+            "label": "Cuenta",
+            "value": "No se necesita"
+          },
+          {
+            "label": "Internet",
+            "value": "No se usa"
+          }
+        ],
+        "sections": [
+          {
+            "id": "who",
+            "title": "De quién es esta política",
+            "paragraphs": [
+              "Frible está hecha por GenarApps, un desarrollador independiente. Esta política explica qué pasa con tu información cuando usas Frible en iPhone y iPad. “Yo” en esta política se refiere al desarrollador."
+            ]
+          },
+          {
+            "id": "information-collected",
+            "title": "Información que recopilo",
+            "paragraphs": [
+              "Ninguna. Frible no tiene cuentas ni servidores, y no contiene herramientas de análisis, publicidad ni reporte de fallos. Frible no hace solicitudes de red, así que nada de lo que haces en la app se envía a mí ni a nadie más, a menos que elijas escribirme un correo (consulta Contactarme).",
+              "Si activaste Compartir con desarrolladores de apps en los ajustes de Análisis de tu dispositivo, Apple puede compartir conmigo reportes de fallos anónimos. Apple los maneja según su propia política de privacidad, y puedes desactivarlo en cualquier momento."
+            ]
+          },
+          {
+            "id": "on-your-device",
+            "title": "Lo que se queda en tu dispositivo",
+            "paragraphs": [
+              "Para funcionar, Frible guarda esta información en tu dispositivo:"
+            ],
+            "items": [
+              "Resaltados y notas: los versículos que marcas, el color, tu nota y cuándo la creaste o la cambiaste.",
+              "Ajustes del lector: fuente, tamaño de texto, espaciado, ancho, colores y si se muestran las notas del obispo Challoner.",
+              "Datos de Daily Verse: tu racha de días (cuántos días seguidos has abierto Frible), el último día que la abriste y un número aleatorio que se usa para elegir el versículo del día. La app comparte estos datos con su widget en el mismo dispositivo. Los versículos vienen del texto de la Biblia incluido en la app.",
+              "Ajustes de recordatorios: si los recordatorios diarios del versículo están activados y a qué hora.",
+              "El texto de la Biblia y el índice de búsqueda, que se preparan en tu dispositivo la primera vez que abres Frible. No contienen nada sobre ti."
+            ]
+          },
+          {
+            "id": "backups",
+            "title": "Respaldos",
+            "paragraphs": [
+              "Esta información se incluye en los respaldos de tu propio dispositivo (por ejemplo, el respaldo de iCloud, si lo tienes activado), que Apple maneja según su propia política de privacidad. Frible no la sincroniza en ningún otro lugar."
+            ]
+          },
+          {
+            "id": "ai",
+            "title": "La búsqueda inteligente y el chat de estudio",
+            "paragraphs": [
+              "La búsqueda inteligente usa un modelo de lenguaje incluido en la app para encontrar versículos por significado. El chat de estudio usa Apple Intelligence, el modelo de Apple que funciona en el dispositivo. Tus preguntas y las respuestas se procesan en tu dispositivo y nunca se me envían, a menos que elijas reportar una respuesta (consulta Contactarme).",
+              "Las conversaciones del chat no se guardan. Se borran cuando tocas New Conversation en el chat o cuando la app se cierra. El chat necesita un dispositivo compatible con Apple Intelligence, con Apple Intelligence activado.",
+              "Las respuestas vienen de un modelo de IA y pueden estar equivocadas. Compáralas con el texto.",
+              "Si un mensaje menciona autolesiones o abuso, el chat también muestra contactos de líneas de crisis. Al tocar uno se abre tu app Teléfono, Mensajes o Safari; Frible no envía nada."
+            ]
+          },
+          {
+            "id": "permissions",
+            "title": "Permisos",
+            "paragraphs": [
+              "Frible pide un permiso, y solo si activas los recordatorios diarios del versículo en Settings. La lectura en voz alta usa las voces integradas de tu dispositivo y no necesita ningún permiso."
+            ],
+            "items": [
+              "Notificaciones: para mostrar un recordatorio al día con un versículo. El recordatorio se programa en tu dispositivo; ningún servidor lo envía."
+            ]
+          },
+          {
+            "id": "sharing",
+            "title": "Compartir",
+            "paragraphs": [
+              "Frible nunca comparte nada por su cuenta. Cuando copias un versículo o una respuesta del chat, se va al portapapeles de tu dispositivo, y tú decides dónde pegarlo.",
+              "Los enlaces de la app, como esta política, la página de soporte y las líneas de crisis, se abren en Safari, Teléfono o Mensajes solo cuando los tocas."
+            ]
+          },
+          {
+            "id": "contact",
+            "title": "Contactarme y reportar una respuesta",
+            "paragraphs": [
+              "Contact Support en Settings y Report Response en el chat abren un correo dirigido a mí en tu propia app de correo. Un reporte incluye el motivo que elegiste, tu pregunta y la respuesta, para que yo pueda ver qué salió mal. Puedes editar o borrar cualquier parte antes de enviarlo, y nada se envía a menos que tú lo envíes.",
+              "Uso estos correos solo para responderte y para corregir problemas en Frible, y no los vendo ni los comparto. Para que borre nuestros correos, pídemelo en la misma dirección."
+            ]
+          },
+          {
+            "id": "deleting",
+            "title": "Borrar tus datos",
+            "items": [
+              "Elimina un resaltado o una nota deslizándolo en la pestaña Notes, o con Remove annotation en el editor.",
+              "Restablece los ajustes del lector con Reset to Defaults en Settings › Reading Appearance.",
+              "Desactiva Daily Verse Notification en Settings › Notifications para eliminar los recordatorios programados.",
+              "Borra un chat con New Conversation en el chat.",
+              "Borra la app Frible para eliminar todo lo que guardó en tu dispositivo."
+            ]
+          },
+          {
+            "id": "children",
+            "title": "Niños",
+            "paragraphs": [
+              "Frible no recopila información personal de nadie, incluidos los niños menores de 13 años."
+            ]
+          },
+          {
+            "id": "changes",
+            "title": "Cambios a esta política",
+            "paragraphs": [
+              "Si una versión futura maneja tu información de otra forma, actualizaré esta página y la fecha de arriba antes de que esa versión salga."
+            ]
+          }
+        ]
+      },
+      "faq": [
+        {
+          "question": "¿Necesito conexión a internet?",
+          "answer": "No. La Biblia completa, la búsqueda y el chat de estudio están en tu dispositivo y funcionan sin conexión."
+        },
+        {
+          "question": "¿Por qué no puedo usar el chat de estudio?",
+          "answer": "El chat usa Apple Intelligence. Necesita un dispositivo compatible con Apple Intelligence, con Apple Intelligence activado en Ajustes. Todo lo demás en Frible funciona sin él."
+        },
+        {
+          "question": "¿Cómo reporto una respuesta del chat equivocada o dañina?",
+          "answer": "Mantén presionada la respuesta y elige Report Response. Se abre un correo con tu pregunta y la respuesta, que puedes revisar antes de enviarlo."
+        },
+        {
+          "question": "¿Qué traducción incluye?",
+          "answer": "La Biblia Douay-Rheims, revisión de Challoner (edición de 1899), que es de dominio público."
+        },
+        {
+          "question": "¿Cómo agrego el widget Daily Verse?",
+          "answer": "Mantén presionada una parte vacía de tu pantalla de inicio, toca Editar y luego Agregar widget. Busca Frible y elige un tamaño."
+        },
+        {
+          "question": "¿Mis resaltados pasan a un dispositivo nuevo?",
+          "answer": "Forman parte del respaldo de tu iPhone o iPad, así que al restaurar ese respaldo en un dispositivo nuevo se pasan con él. Frible no los sincroniza por su cuenta."
+        }
+      ]
+    },
+    {
+      "slug": "medically",
+      "tagline": "Tus expedientes médicos, privados y sin conexión.",
+      "description": [
+        "Medically guarda tus resultados de laboratorio, consultas médicas, medicamentos y padecimientos en un solo lugar en tu iPhone o iPad. Funciona totalmente sin conexión: no hay cuenta, ni servidor, ni sincronización.",
+        "Escanea o importa resultados de laboratorio, dicta notas de consultas que se transcriben en tu dispositivo, lleva el control de tus recetas y sus horarios, y agrupa todo por padecimiento para que puedas compartir exactamente lo que un médico necesita.",
+        "Medically guarda registros. No da consejos médicos, así que siempre habla con un profesional de la salud sobre tu salud."
+      ],
+      "category": "Medicina",
+      "languages": [
+        "Inglés",
+        "Español"
+      ],
+      "platforms": [
+        {
+          "device": "iphone",
+          "requires": "iOS 17.0 o posterior"
+        },
+        {
+          "device": "ipad",
+          "requires": "iPadOS 17.0 o posterior"
+        }
+      ],
+      "features": [
+        "Importa resultados de laboratorio como PDF o fotos desde Archivos, Fotos, el escáner de documentos o el menú Compartir, y etiquétalos",
+        "Registra consultas y síntomas escribiendo o dictando. La voz se transcribe en tu dispositivo",
+        "Lleva el control de tus medicamentos con dosis, presentación, horario y las fechas en que los tomaste",
+        "Vincula registros a un padecimiento, combina padecimientos y comparte todo lo de un padecimiento de una sola vez",
+        "Mantén un perfil de salud con tipo de sangre, alergias, historial de estatura y peso y un contacto de emergencia, con importación opcional desde la app Salud",
+        "Bloquea la app con Face ID o tu código, y haz un respaldo completo que puedas restaurar después"
+      ],
+      "screenshots": [
+        {
+          "caption": "Resultados de laboratorio",
+          "alt": "Captura de pantalla de Medically: una lista de resultados de laboratorio importados con etiquetas"
+        },
+        {
+          "caption": "Historial",
+          "alt": "Captura de pantalla de Medically: consultas médicas y notas de síntomas"
+        },
+        {
+          "caption": "Medicamentos",
+          "alt": "Captura de pantalla de Medically: un medicamento con su dosis y horario"
+        },
+        {
+          "caption": "Padecimientos",
+          "alt": "Captura de pantalla de Medically: registros vinculados a un padecimiento"
+        },
+        {
+          "caption": "Perfil",
+          "alt": "Captura de pantalla de Medically: el perfil de salud con tipo de sangre y alergias"
+        }
+      ],
+      "privacy": {
+        "updated": "2026-10-06",
+        "summary": [
+          "Medically no recopila ningún dato. Tus expedientes de salud nunca me llegan a mí ni a ningún servidor.",
+          "Todo se guarda en tu dispositivo, y puedes bloquear la app con Face ID o tu código.",
+          "El dictado se transcribe en tu dispositivo, y la grabación se borra justo después.",
+          "Tus registros salen de tu dispositivo solo cuando tú los compartes, exportas o respaldas."
+        ],
+        "glance": [
+          {
+            "label": "Datos recopilados",
+            "value": "Ninguno"
+          },
+          {
+            "label": "Rastreo",
+            "value": "Ninguno"
+          },
+          {
+            "label": "Dónde están los datos",
+            "value": "Solo en tu dispositivo"
+          },
+          {
+            "label": "Cuenta",
+            "value": "No se necesita"
+          },
+          {
+            "label": "Internet",
+            "value": "No se usa"
+          }
+        ],
+        "sections": [
+          {
+            "id": "who",
+            "title": "De quién es esta política",
+            "paragraphs": [
+              "Medically está hecha por GenarApps, un desarrollador independiente. Esta política explica qué pasa con tu información cuando usas Medically en iPhone y iPad. En esta política, “yo” se refiere al desarrollador."
+            ]
+          },
+          {
+            "id": "information-collected",
+            "title": "Información que recopilo",
+            "paragraphs": [
+              "Ninguna. Medically no tiene cuentas ni servidores, y no contiene herramientas de analítica, publicidad ni reporte de fallos. La app no se conecta a internet en absoluto, así que tus registros nunca se me envían a mí ni a nadie más."
+            ]
+          },
+          {
+            "id": "on-your-device",
+            "title": "Lo que se queda en tu dispositivo",
+            "paragraphs": [
+              "Medically guarda en tu dispositivo los registros que creas:"
+            ],
+            "items": [
+              "Resultados de laboratorio y otros archivos que importas, con sus etiquetas.",
+              "Consultas, notas de síntomas y texto dictado.",
+              "Medicamentos y recetas, con dosis, presentación, horario y fechas.",
+              "Padecimientos y los registros vinculados a ellos.",
+              "Tu perfil de salud: fecha de nacimiento, sexo, tipo de sangre, historial de estatura y peso, alergias y contacto de emergencia.",
+              "Ajustes de la app, como si el bloqueo de la app está activado."
+            ]
+          },
+          {
+            "id": "storage",
+            "title": "Cómo se guarda",
+            "paragraphs": [
+              "Los archivos importados se guardan con la protección de archivos más fuerte de iOS, así que no se pueden leer mientras tu dispositivo está bloqueado. También aparecen en la carpeta de Medically en la app Archivos de tu dispositivo.",
+              "Esta información se incluye en los respaldos de tu propio dispositivo (por ejemplo, el respaldo de iCloud, si lo tienes activado), que Apple maneja según su propia política de privacidad. Medically no la sincroniza con ningún otro lugar."
+            ]
+          },
+          {
+            "id": "apple-health",
+            "title": "La app Salud",
+            "paragraphs": [
+              "Si lo permites, Medically lee tu fecha de nacimiento, sexo, tipo de sangre, estatura y peso de la app Salud para llenar tu perfil. Solo lee; nunca escribe en la app Salud.",
+              "Los datos de salud se usan solo dentro de la app. Nunca se usan para publicidad y nunca se comparten con nadie. Puedes desactivar el acceso en cualquier momento en Ajustes › Privacidad y seguridad › Salud."
+            ]
+          },
+          {
+            "id": "permissions",
+            "title": "Permisos",
+            "paragraphs": [
+              "Medically pide cada permiso solo cuando usas la función que lo necesita. Puedes cambiarlos en cualquier momento en Ajustes de tu dispositivo."
+            ],
+            "items": [
+              "Cámara: para escanear resultados de laboratorio en papel con el escáner de documentos.",
+              "Micrófono: para dictar notas. Un modelo de voz integrado en la app transcribe el audio en tu dispositivo, y la grabación se borra en cuanto se transcribe.",
+              "Contactos: para elegir un contacto de emergencia. Medically usa solo el contacto que eliges.",
+              "Face ID: para desbloquear la app cuando el bloqueo de la app está activado.",
+              "Salud: acceso de solo lectura, como se describe arriba.",
+              "Fotos: cuando importas desde Fotos, iOS muestra un selector y Medically recibe solo las fotos que seleccionas."
+            ]
+          },
+          {
+            "id": "sharing",
+            "title": "Compartir, exportaciones y respaldos",
+            "paragraphs": [
+              "Tus registros salen de tu dispositivo solo cuando tú eliges enviarlos:"
+            ],
+            "items": [
+              "Compartir: puedes compartir un registro, o todo lo vinculado a un padecimiento, como texto y archivos desde el menú Compartir de iOS. Medically muestra un aviso primero. A dónde va después depende de la app o la persona que elijas.",
+              "Archivos de respaldo: en Ajustes puedes crear un archivo .medicallybackup completo. Este archivo no está cifrado, así que cualquiera que lo obtenga puede leer tus registros. Guárdalo en un lugar privado, como tu propio iCloud Drive o una computadora de confianza.",
+              "Restaurar un respaldo reemplaza todos los datos que hay en la app en ese momento."
+            ]
+          },
+          {
+            "id": "deleting",
+            "title": "Borrar tus datos",
+            "items": [
+              "Borra un registro o archivo adjunto individual dentro de la app.",
+              "Borra la app Medically para eliminar todos sus datos de tu dispositivo.",
+              "Borra cualquier archivo de respaldo que hayas exportado, ya que son copias aparte."
+            ]
+          },
+          {
+            "id": "medical-advice",
+            "title": "No es consejo médico",
+            "paragraphs": [
+              "Medically te ayuda a llevar tus registros. No diagnostica, no trata ni da consejos médicos. Siempre consulta a un profesional de la salud sobre tu salud."
+            ]
+          },
+          {
+            "id": "children",
+            "title": "Niños",
+            "paragraphs": [
+              "Medically no recopila información personal de nadie, incluidos niños menores de 13 años."
+            ]
+          },
+          {
+            "id": "changes",
+            "title": "Cambios a esta política",
+            "paragraphs": [
+              "Si una versión futura maneja tu información de otra forma, actualizaré esta página y la fecha de arriba antes de que se publique esa versión."
+            ]
+          }
+        ]
+      },
+      "faq": [
+        {
+          "question": "¿Medically se sincroniza entre mi iPhone y mi iPad?",
+          "answer": "No. Medically no tiene sincronización. Para pasar tus registros, haz un respaldo en Ajustes y restáuralo en el otro dispositivo."
+        },
+        {
+          "question": "¿El archivo de respaldo está cifrado?",
+          "answer": "No. Cualquiera que tenga el archivo puede leerlo. Guárdalo en un lugar privado y borra las copias que ya no necesites."
+        },
+        {
+          "question": "¿Por qué Medically pide acceso al micrófono?",
+          "answer": "Solo para dictar notas. La voz se convierte en texto en tu dispositivo y la grabación se borra justo después."
+        },
+        {
+          "question": "¿Medically puede explicar mis resultados de laboratorio?",
+          "answer": "No. Medically guarda y organiza tus registros. Pide a un profesional de la salud que los interprete."
+        },
+        {
+          "question": "¿Cómo borro todo?",
+          "answer": "Borra la app. Todavía no hay un botón para borrar todo de una vez. También borra cualquier archivo de respaldo que hayas exportado."
+        }
+      ]
+    },
+    {
+      "slug": "offlineplays",
+      "tagline": "Juegos de mesa, de cartas y rompecabezas. Juega en persona con quien tengas cerca, sin internet.",
+      "description": [
+        "OfflinePlays convierte los iPhone y iPad que te rodean en una mesa de juego. Los dispositivos se conectan directamente entre sí por Wi-Fi y Bluetooth, así que pueden jugar juntos en un avión, en un campamento o en cualquier lugar sin señal. No hay cuentas, servidores ni anuncios.",
+        "Toca a un jugador cercano para invitarlo, elige un juego en la sala, toca Ready y a jugar: uno contra uno o toda la mesa a la vez. Si estás solo, la sección Play solo tiene rompecabezas y juegos de cartas en tres niveles, sin ninguna conexión."
+      ],
+      "category": "Juegos",
+      "languages": [
+        "Inglés"
+      ],
+      "platforms": [
+        {
+          "device": "iphone",
+          "requires": "iOS 26.4 o posterior"
+        },
+        {
+          "device": "ipad",
+          "requires": "iPadOS 26.4 o posterior"
+        }
+      ],
+      "features": [
+        "Juegos de mesa y de cartas para jugar cara a cara, como Ajedrez, Damas, Backgammon, Mancala y Cuatro en línea, además de originales como Fleet Hunt",
+        "Juegos en grupo para toda la mesa, como Parchís para hasta 4 y juegos de cartas para más, en una sala de hasta 8 personas",
+        "Juega solo: Solitario, Solitario Spider, Buscaminas y Sudoku en nivel Principiante, Intermedio y Experto, con tu avance guardado sobre la marcha",
+        "Variantes de reglas para elegir antes de empezar, como Chess960 y damas voladoras",
+        "Una pantalla Nearby que encuentra jugadores y envía invitaciones que pueden aceptar o rechazar, con reconexión automática si un dispositivo se desconecta",
+        "Revancha con un toque, un marcador de victorias, empates y derrotas de la sesión, y tus estadísticas de cada juego en tu perfil",
+        "Un Shared Canvas para dibujar juntos"
+      ],
+      "screenshots": [
+        {
+          "caption": "Noche de juegos",
+          "alt": "Captura de pantalla de OfflinePlays: la pantalla Nearby y la galería de juegos, bajo el titular “Game night, all in one app.”"
+        },
+        {
+          "caption": "1 contra 1",
+          "alt": "Captura de pantalla de OfflinePlays: partidas de Ajedrez y Backgammon en curso entre Alex y Riley, bajo el titular “Challenge friends and family.”"
+        },
+        {
+          "caption": "Juega en grupo",
+          "alt": "Captura de pantalla de OfflinePlays: una partida de Parchís de cuatro jugadores, bajo el titular “Bring the whole table.”"
+        },
+        {
+          "caption": "Juegos en solitario",
+          "alt": "Captura de pantalla de OfflinePlays: Solitario, Buscaminas y Sudoku, bajo el titular “Just you? Deal yourself in.”"
+        },
+        {
+          "caption": "Tus reglas",
+          "alt": "Captura de pantalla de OfflinePlays: el selector de reglas con Chess960 y Solitario Spider, bajo el titular “Your favorite games, your way.”"
+        },
+        {
+          "caption": "Juega con quien tengas cerca",
+          "alt": "Captura de pantalla de OfflinePlays: jugadores cercanos y una invitación de Alex para jugar Backgammon, bajo el titular “No internet? No problem.”"
+        },
+        {
+          "caption": "Revancha",
+          "alt": "Captura de pantalla de OfflinePlays: una partida ganada de Cuatro en línea con el botón Rematch y el marcador del perfil, bajo el titular “One more? One tap.”"
+        },
+        {
+          "caption": "Sin anuncios",
+          "alt": "Captura de pantalla de OfflinePlays: sin anuncios, sin internet, sin cuenta y sin rastreo, bajo el titular “No ads. Just play.”"
+        }
+      ],
+      "privacy": {
+        "updated": "2026-12-09",
+        "summary": [
+          "OfflinePlays no recopila ningún dato. No hay cuentas, servidores, anuncios ni analíticas.",
+          "Las partidas se juegan directamente entre dispositivos cercanos por Wi-Fi o Bluetooth, y la conexión siempre está cifrada.",
+          "Los jugadores con los que te conectas ven tu apodo, tus jugadas y todo lo que dibujes o compartas en el lienzo.",
+          "Tu perfil, tus estadísticas y tus juegos en solitario se guardan solo en tu dispositivo.",
+          "Si me escribes por correo, tú decides qué enviar."
+        ],
+        "glance": [
+          {
+            "label": "Datos recopilados",
+            "value": "Ninguno"
+          },
+          {
+            "label": "Rastreo",
+            "value": "Ninguno"
+          },
+          {
+            "label": "Se comparte con",
+            "value": "Los jugadores cercanos con los que juegas"
+          },
+          {
+            "label": "Cuenta",
+            "value": "No se necesita"
+          },
+          {
+            "label": "Internet",
+            "value": "No se usa"
+          }
+        ],
+        "sections": [
+          {
+            "id": "who",
+            "title": "De quién es esta política",
+            "paragraphs": [
+              "OfflinePlays está hecha por GenarApps, un desarrollador independiente. Esta política explica qué pasa con tu información cuando usas OfflinePlays en iPhone y iPad. En esta política, “yo” se refiere al desarrollador."
+            ]
+          },
+          {
+            "id": "information-collected",
+            "title": "Información que recopilo",
+            "paragraphs": [
+              "Ninguna. OfflinePlays no tiene cuentas ni servidores, y no contiene herramientas de analíticas, publicidad ni reportes de fallos. La app en sí nunca se conecta a internet, así que nada de lo que haces en ella me llega, a menos que decidas escribirme por correo (consulta Contactarme).",
+              "Si activaste Compartir con desarrolladores de apps en los ajustes de Análisis de tu dispositivo, Apple puede compartir conmigo reportes de fallos anónimos. Apple los maneja según su propia política de privacidad, y puedes desactivarlo en cualquier momento."
+            ]
+          },
+          {
+            "id": "on-your-device",
+            "title": "Lo que se queda en tu dispositivo",
+            "items": [
+              "Tu apodo. Hasta que lo cambies, es el tipo de tu dispositivo más cuatro caracteres al azar, como “iPhone 1A2B”.",
+              "Un ID de jugador aleatorio que te identifica ante los jugadores cercanos, y el nombre con el que tu dispositivo se anuncia ante ellos.",
+              "Tus estadísticas: victorias, derrotas, empates y totales de cada juego, y un registro breve de cada partida terminada (el juego, el resultado y la fecha).",
+              "Tus juegos en solitario: la partida en curso de cada nivel, para que puedas retomarla, y tus resultados, mejores tiempos y pistas usadas.",
+              "Si ya viste la pantalla de bienvenida."
+            ]
+          },
+          {
+            "id": "backups",
+            "title": "Respaldos",
+            "paragraphs": [
+              "Esta información se incluye en los respaldos de tu dispositivo (por ejemplo, el Respaldo en iCloud, si lo tienes activado), que Apple maneja según su propia política de privacidad. OfflinePlays no la sincroniza en ningún otro lugar."
+            ]
+          },
+          {
+            "id": "nearby-play",
+            "title": "Jugar con dispositivos cercanos",
+            "paragraphs": [
+              "OfflinePlays usa Multipeer Connectivity de Apple para conectarse directamente con dispositivos cerca de ti. Cada conexión está cifrada, y nada pasa por internet ni por un servidor.",
+              "Esto es lo que reciben los dispositivos de los demás jugadores:"
+            ],
+            "items": [
+              "En la pantalla Nearby: tu apodo, tu ID de jugador y si ya estás en una partida.",
+              "Durante una partida: tus jugadas.",
+              "En el Shared Canvas: las líneas que dibujas, y una foto si eliges una como fondo. Antes de enviar una foto, OfflinePlays la reduce y le quita los datos de ubicación y de la cámara."
+            ]
+          },
+          {
+            "id": "permissions",
+            "title": "Permisos",
+            "paragraphs": [
+              "OfflinePlays pide cada permiso la primera vez que lo necesita. Puedes cambiarlos en Ajustes de tu dispositivo en cualquier momento. Sin acceso a Red local y Bluetooth, OfflinePlays no puede encontrar a otros jugadores."
+            ],
+            "items": [
+              "Red local: para encontrar jugadores cercanos y crear partidas sin internet.",
+              "Bluetooth: para encontrar jugadores cercanos y conectarse con ellos.",
+              "Fotos (solo agregar): se pide solo si eliges Save Image al compartir un lienzo, para que la imagen se pueda guardar en tu fototeca. Con este permiso, OfflinePlays no puede ver tus fotos.",
+              "Para elegir un fondo para el lienzo se usa el selector de fotos del sistema: OfflinePlays recibe solo la foto que seleccionas y no necesita ningún permiso para ello."
+            ]
+          },
+          {
+            "id": "sharing",
+            "title": "Compartir",
+            "paragraphs": [
+              "OfflinePlays nunca comparte nada por su cuenta. Cuando compartes un lienzo, se abre la hoja Compartir de iOS y tú decides a dónde va la imagen.",
+              "Support website, Contact support y Privacy policy, en Profile › About, abren Safari o tu app de correo, y solo cuando los tocas."
+            ]
+          },
+          {
+            "id": "deleting",
+            "title": "Borrar tus datos",
+            "paragraphs": [
+              "Todavía no hay un botón para restablecer en la app. Para borrar tu apodo, tu ID de jugador, tus estadísticas y tus juegos en solitario, borra la app OfflinePlays. Los demás jugadores conservan sus propias estadísticas en sus propios dispositivos."
+            ]
+          },
+          {
+            "id": "contact",
+            "title": "Contactarme",
+            "paragraphs": [
+              "Contact support, en Profile › About, abre un correo en tu propia app de correo, dirigido a mí, con la versión de la app en el asunto. No se envía nada a menos que tú lo envíes.",
+              "Uso estos correos solo para responderte y para corregir problemas en OfflinePlays, y no los vendo ni los comparto. Si quieres que borre nuestros correos, pídemelo en la misma dirección."
+            ]
+          },
+          {
+            "id": "children",
+            "title": "Niños",
+            "paragraphs": [
+              "OfflinePlays no recopila información personal de nadie, incluidos los niños menores de 13 años. Los jugadores cercanos pueden ver el apodo que elijas, así que los niños no deberían usar su nombre completo."
+            ]
+          },
+          {
+            "id": "changes",
+            "title": "Cambios a esta política",
+            "paragraphs": [
+              "Si una versión futura maneja tu información de otra forma, actualizaré esta página y la fecha de arriba antes de que esa versión salga."
+            ]
+          }
+        ]
+      },
+      "faq": [
+        {
+          "question": "¿Por qué no veo a otros jugadores?",
+          "answer": "Ambos dispositivos necesitan tener OfflinePlays abierta, con Wi-Fi y Bluetooth activados y el acceso a Red local permitido en Ajustes › Privacidad y seguridad › Red local. Quédense a unos pocos metros uno del otro."
+        },
+        {
+          "question": "¿Necesitamos internet o la misma red Wi-Fi?",
+          "answer": "No. Los dispositivos se conectan directamente entre sí, así que pueden jugar sin internet y sin una red compartida. Solo hace falta que Wi-Fi y Bluetooth estén activados."
+        },
+        {
+          "question": "¿Cuántas personas pueden jugar?",
+          "answer": "Hasta 8 personas pueden unirse a una sala. La galería de juegos muestra para cuántos jugadores es cada juego: uno contra uno en juegos como Ajedrez, hasta 4 en Parchís, y más en los juegos de cartas y el Shared Canvas."
+        },
+        {
+          "question": "¿Puedo jugar solo?",
+          "answer": "Sí. La sección Play solo de la pantalla de inicio tiene Solitario, Solitario Spider, Buscaminas y Sudoku en tres niveles. Funcionan solo en tu dispositivo, sin sala ni conexión, y la partida en curso se guarda para que puedas volver a ella."
+        },
+        {
+          "question": "¿Qué pasa si se cae la conexión?",
+          "answer": "OfflinePlays se reconecta sola y la partida sigue donde se quedó. Si un dispositivo se ausenta unos 45 segundos, o se cierra la app, ese jugador sale de la sala y la partida termina."
+        },
+        {
+          "question": "¿Por qué OfflinePlays pide agregar a mis fotos?",
+          "answer": "Solo cuando compartes un lienzo y eliges Save Image. El permiso deja que la imagen se guarde; no deja que OfflinePlays vea tus fotos."
+        },
+        {
+          "question": "¿Cómo restablezco mis estadísticas?",
+          "answer": "Todavía no hay un botón para restablecer. Al borrar la app se borran tus estadísticas, tus juegos en solitario, tu apodo y tu ID de jugador."
+        }
+      ]
+    },
+    {
+      "slug": "isellsomething",
+      "tagline": "Sabe cuánto cuesta cada unidad. Recetas, pedidos, existencias y ganancias, todo sin conexión.",
+      "description": [
+        "I Sell Something es para quienes hacen cosas y las venden: reposteros, cocineros, quienes hacen velas, artesanos. Registra lo que compras y lo que haces, y la app calcula cuánto cuesta en realidad cada unidad, qué pedidos aún tienen trabajo pendiente y cuánto ganas de verdad.",
+        "No hay cuenta, ni anuncios, ni analíticas. Todo se queda en tu iPhone y funciona sin conexión. Mapas de Apple, para buscar direcciones y medir distancias por carretera, es opcional y está desactivado hasta que lo actives."
+      ],
+      "category": "Negocios",
+      "languages": [
+        "Inglés",
+        "Español"
+      ],
+      "platforms": [
+        {
+          "device": "iphone",
+          "requires": "iOS 26.0 o posterior"
+        }
+      ],
+      "features": [
+        "Una pantalla Hoy con lo que vence, lo que tienes que hacer para cumplirlo y quién te sigue debiendo, más una notificación opcional con un resumen diario",
+        "Pedidos de Pendiente a Listo a Entregado, con paquetes como “Caja de 6”, pagos, horas de entrega y direcciones de entrega",
+        "Recetas hechas de ingredientes, de otros productos o de ambos, y lotes que actualizan solos tus existencias y tus costos",
+        "Compras que guardan el precio que pagaste, para que tus costos sigan los precios reales",
+        "Precios que muestran cuánto cuesta una unidad y el margen de cada paquete mientras le pones precio",
+        "Estadísticas con ventas, costo, ganancia y margen por semana o por mes, y tus productos más vendidos por ganancia",
+        "Estimaciones de envío con tu propia tarifa, medidas en línea recta en tu iPhone o por carretera con Mapas de Apple",
+        "Archivos de respaldo que puedes exportar e importar cuando quieras"
+      ],
+      "screenshots": [
+        {
+          "caption": "Costo por unidad",
+          "alt": "Captura de pantalla de I Sell Something: un producto de galletas con chispas de chocolate con su costo estimado por unidad y una Box of 6 a $14.00, bajo el titular “Know what every unit costs.”"
+        },
+        {
+          "caption": "Hoy",
+          "alt": "Captura de pantalla de I Sell Something: la pantalla Today con lo que hay que hacer y los pedidos por entregar, bajo el titular “Start the day knowing what to make.”"
+        },
+        {
+          "caption": "Pedidos",
+          "alt": "Captura de pantalla de I Sell Something: la lista de Orders y un pedido listo para entregar, bajo el titular “Every order, from pending to delivered.”"
+        },
+        {
+          "caption": "Lotes",
+          "alt": "Captura de pantalla de I Sell Something: la hoja Make Batch tomando ingredientes de las existencias, bajo el titular “Make a batch. Stock follows.”"
+        },
+        {
+          "caption": "Compras",
+          "alt": "Captura de pantalla de I Sell Something: el historial de existencias de un ingrediente con compras y lotes, bajo el titular “Every purchase keeps the price you paid.”"
+        },
+        {
+          "caption": "Precios",
+          "alt": "Captura de pantalla de I Sell Something: la pantalla Pricing con el costo y el margen de cada paquete, bajo el titular “Price with your margin in view.”"
+        },
+        {
+          "caption": "Estadísticas",
+          "alt": "Captura de pantalla de I Sell Something: ventas, ganancia y margen semanales en Insights, bajo el titular “See what you really earn.”"
+        },
+        {
+          "caption": "Privada por diseño",
+          "alt": "Captura de pantalla de I Sell Something: funciona sin conexión, sin cuenta, tus datos se quedan en tu iPhone y sin anuncios, bajo el titular “Your business. Your iPhone.”"
+        }
+      ],
+      "privacy": {
+        "updated": "2026-12-09",
+        "summary": [
+          "I Sell Something no recopila ningún dato. No hay cuentas, servidores, anuncios ni analíticas.",
+          "Tus productos, ingredientes, pedidos y clientes se guardan solo en tu iPhone.",
+          "Mapas de Apple está desactivado hasta que lo actives. Mientras está activado, Apple recibe las direcciones que buscas y los lugares entre los que mides. Mientras está desactivado, la app no hace ninguna solicitud de red.",
+          "Tu ubicación se lee solo cuando tocas Usar ubicación actual, y nunca sale de tu iPhone, salvo que Mapas de Apple mida una distancia por carretera desde ella.",
+          "Si me escribes por correo, tú eliges qué enviar."
+        ],
+        "glance": [
+          {
+            "label": "Datos recopilados",
+            "value": "Ninguno"
+          },
+          {
+            "label": "Rastreo",
+            "value": "Ninguno"
+          },
+          {
+            "label": "Compartidos con",
+            "value": "Apple, solo si activas Mapas de Apple"
+          },
+          {
+            "label": "Cuenta",
+            "value": "No se necesita"
+          },
+          {
+            "label": "Internet",
+            "value": "Solo para Mapas de Apple, desactivado por omisión"
+          }
+        ],
+        "sections": [
+          {
+            "id": "who",
+            "title": "De quién es esta política",
+            "paragraphs": [
+              "I Sell Something está hecha por GenarApps, un desarrollador independiente. Esta política explica qué pasa con tu información cuando usas I Sell Something en iPhone. En esta política, “yo” se refiere al desarrollador."
+            ]
+          },
+          {
+            "id": "information-collected",
+            "title": "Información que recopilo",
+            "paragraphs": [
+              "Ninguna. I Sell Something no tiene cuentas ni servidores, y no contiene herramientas de analíticas, publicidad ni reporte de fallos. Nada de lo que registras en ella se me envía, a menos que decidas escribirme por correo (consulta Contacto).",
+              "Si activaste Compartir con desarrolladores de apps en los ajustes de Análisis de tu dispositivo, Apple puede compartir conmigo reportes de fallos anónimos. Apple los maneja según su propia política de privacidad, y puedes desactivarlo en cualquier momento."
+            ]
+          },
+          {
+            "id": "on-your-device",
+            "title": "Lo que se queda en tu dispositivo",
+            "paragraphs": [
+              "Todo lo que registras se guarda en la app, en tu iPhone:"
+            ],
+            "items": [
+              "Tus ingredientes, preparaciones, productos, recetas, notas, compras, lotes y conteos de existencias.",
+              "Tus pedidos, con sus paquetes, pagos, fechas de entrega, direcciones de entrega, ubicaciones, distancias y envíos.",
+              "Tus clientes: el nombre, el número de teléfono y las notas que escribes para cada uno.",
+              "Tus orígenes (los lugares desde donde envías) y sus ubicaciones.",
+              "Tu configuración, como moneda, unidades, margen, tarifa de envío, costos y resumen diario."
+            ]
+          },
+          {
+            "id": "customers",
+            "title": "La información de tus clientes",
+            "paragraphs": [
+              "Los nombres, números de teléfono, notas y direcciones de entrega de tus clientes son información sobre otras personas. I Sell Something los guarda solo en tu iPhone, y nunca contacta a tus clientes ni comparte sus datos. Por favor, registra solo lo que necesitas para surtir sus pedidos."
+            ]
+          },
+          {
+            "id": "backups",
+            "title": "Respaldos",
+            "paragraphs": [
+              "Tus datos se incluyen en los respaldos de tu propio iPhone (por ejemplo, el respaldo en iCloud, si lo tienes activado, o un respaldo en tu computadora), que Apple maneja según su propia política de privacidad. I Sell Something no los sincroniza en ningún otro lugar.",
+              "Exportar respaldo, en Configuración › Respaldo, crea un archivo con todos tus datos, y tú eliges dónde guardarlo. Antes de que Importar respaldo reemplace tus datos, la app guarda una copia de tus datos actuales en su propia carpeta, que la app Archivos muestra bajo “I Sell”. Guarda los archivos de respaldo en un lugar de confianza, ya que contienen la información de tus clientes."
+            ]
+          },
+          {
+            "id": "apple-maps",
+            "title": "Mapas de Apple",
+            "paragraphs": [
+              "Mapas de Apple es una función opcional, desactivada hasta que la actives en Configuración › Funciones adicionales, en los pasos de bienvenida o en la pantalla Mapas y ubicación. Mientras está desactivada, I Sell Something no hace ninguna solicitud de red y las distancias se miden en línea recta en tu iPhone.",
+              "Mientras está activada, estas solicitudes van a Apple, sin cuenta y sin nada que te identifique por nombre:"
+            ],
+            "items": [
+              "El texto que escribes en un campo de dirección, para sugerir direcciones.",
+              "La zona del mapa que ves cuando colocas un marcador.",
+              "Las dos ubicaciones de cada distancia por carretera: el origen y la ubicación de entrega del pedido."
+            ]
+          },
+          {
+            "id": "location",
+            "title": "Tu ubicación",
+            "paragraphs": [
+              "I Sell Something lee tu ubicación solo cuando tocas Usar ubicación actual, para indicar a dónde va un pedido o desde dónde envías. Hace una sola lectura, la guarda como la ubicación de esa dirección y no te rastrea. Leer tu ubicación no necesita conexión a internet."
+            ]
+          },
+          {
+            "id": "notifications",
+            "title": "Notificaciones",
+            "paragraphs": [
+              "El resumen diario es una notificación local que tu iPhone programa y muestra. No usa notificaciones push ni internet."
+            ]
+          },
+          {
+            "id": "permissions",
+            "title": "Permisos",
+            "paragraphs": [
+              "I Sell Something pide cada permiso la primera vez que lo necesita, nunca al abrirse. Puedes cambiarlos en Ajustes de tu iPhone en cualquier momento, y la app funciona sin ellos."
+            ],
+            "items": [
+              "Ubicación (Mientras se usa la app): se pide la primera vez que tocas Usar ubicación actual o Permitir acceso a la ubicación.",
+              "Notificaciones: se pide la primera vez que activas el resumen diario."
+            ]
+          },
+          {
+            "id": "sharing",
+            "title": "Compartir",
+            "paragraphs": [
+              "I Sell Something nunca comparte nada por su cuenta. Cuando exportas un respaldo, tú decides a dónde va el archivo. Copiar pone una dirección de entrega en tu portapapeles, y Abrir en Mapas le pasa la ubicación o la dirección de un pedido a la app Mapas de Apple, y solo cuando los tocas."
+            ]
+          },
+          {
+            "id": "deleting",
+            "title": "Eliminar tus datos",
+            "paragraphs": [
+              "Puedes eliminar o archivar cualquier ingrediente, producto, pedido o cliente en la app. Para borrarlo todo, elimina la app I Sell Something: eso borra sus datos y las copias que guardó antes de una importación. Los archivos de respaldo que exportaste y guardaste en otro lugar se quedan hasta que los elimines, y los respaldos de tu dispositivo siguen las reglas de Apple."
+            ]
+          },
+          {
+            "id": "contact",
+            "title": "Contacto",
+            "paragraphs": [
+              "Si me escribes por correo para pedir soporte, uso tu correo solo para responderte y para corregir problemas en I Sell Something, y no lo vendo ni lo comparto. Por favor, no envíes un archivo de respaldo a menos que yo te lo pida, ya que contiene la información de tus clientes. Para que se borren nuestros correos, pídemelo en la misma dirección."
+            ]
+          },
+          {
+            "id": "children",
+            "title": "Niños",
+            "paragraphs": [
+              "I Sell Something no recopila información personal de nadie, incluidos niños menores de 13 años."
+            ]
+          },
+          {
+            "id": "changes",
+            "title": "Cambios a esta política",
+            "paragraphs": [
+              "Si una versión futura maneja tu información de otra forma, actualizaré esta página y la fecha de arriba antes de que esa versión salga."
+            ]
+          }
+        ]
+      },
+      "faq": [
+        {
+          "question": "¿I Sell Something necesita internet?",
+          "answer": "No. Todo funciona sin conexión. La única función que usa internet es Mapas de Apple, que está desactivada hasta que la actives en Configuración › Funciones adicionales."
+        },
+        {
+          "question": "¿Cómo calcula la app cuánto cuesta una unidad?",
+          "answer": "Cada lote toma sus ingredientes de tus existencias a los precios que pagaste por ellos, así que el costo de una unidad sigue tus compras reales. Puedes agregar mano de obra y gastos en Configuración › Costos avanzados."
+        },
+        {
+          "question": "¿Puedo usarla para cosas que no sean comida?",
+          "answer": "Sí. Los ingredientes, las recetas y los lotes sirven para cualquier cosa que hagas, como velas, jabón o artesanías. Puedes vender por pieza, por peso o por volumen."
+        },
+        {
+          "question": "¿Cómo paso mis datos a un iPhone nuevo?",
+          "answer": "Si restauras un respaldo de iCloud o de tu computadora, tus datos se pasan con él. También puedes usar Exportar respaldo en Configuración › Respaldo, y luego abrir el archivo en el iPhone nuevo e importarlo."
+        },
+        {
+          "question": "¿Cómo se miden las distancias sin Mapas de Apple?",
+          "answer": "En línea recta entre el origen y la ubicación de entrega, en tu iPhone. Por carretera suele ser más largo. Con Mapas de Apple activado, las distancias se miden por carretera."
+        },
+        {
+          "question": "¿Por qué no me llegó mi resumen diario?",
+          "answer": "Revisa que las notificaciones estén permitidas para I Sell en Ajustes de iOS. Los resúmenes se programan con un par de semanas de anticipación, así que abre la app de vez en cuando para que te sigan llegando."
+        }
+      ]
+    }
+  ]
+}

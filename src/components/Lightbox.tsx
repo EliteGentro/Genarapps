@@ -1,5 +1,6 @@
 import { useEffect, useRef } from 'react'
 import type { Screenshot } from '../data/types'
+import { useI18n } from '../i18n/useI18n'
 import { twoDigits } from '../lib/format'
 import { Button } from './Button'
 import { ImageWithFallback } from './ImageWithFallback'
@@ -16,6 +17,7 @@ interface LightboxProps {
 /** Full-size screenshot viewer built on <dialog>: Esc closes, arrow keys page through. */
 export function Lightbox({ appName, screenshots, index, onChange }: LightboxProps) {
   const dialogRef = useRef<HTMLDialogElement>(null)
+  const { t } = useI18n()
   const open = index !== null
   const count = screenshots.length
 
@@ -36,7 +38,7 @@ export function Lightbox({ appName, screenshots, index, onChange }: LightboxProp
   return (
     <dialog
       ref={dialogRef}
-      aria-label={`${appName} screenshots`}
+      aria-label={t.screenshots.list(appName)}
       onClose={() => onChange(null)}
       onCancel={() => onChange(null)}
       onKeyDown={(event) => {
@@ -55,7 +57,7 @@ export function Lightbox({ appName, screenshots, index, onChange }: LightboxProp
               {twoDigits(index + 1)} / {twoDigits(count)} · {shot.caption}
             </p>
             <Button size="sm" tone="ghost" onClick={() => onChange(null)} autoFocus>
-              Close
+              {t.screenshots.close}
             </Button>
           </div>
           <div className="relative mx-auto aspect-[9/19.5] h-[min(64dvh,620px)] max-w-full overflow-hidden border-3 border-line bg-paper">
@@ -73,10 +75,10 @@ export function Lightbox({ appName, screenshots, index, onChange }: LightboxProp
           {count > 1 && (
             <div className="flex justify-between gap-3">
               <Button size="sm" tone="ghost" onClick={() => step(-1)}>
-                ← Previous
+                {t.screenshots.previous}
               </Button>
               <Button size="sm" tone="mint" onClick={() => step(1)}>
-                Next →
+                {t.screenshots.next}
               </Button>
             </div>
           )}

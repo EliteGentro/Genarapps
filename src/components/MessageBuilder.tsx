@@ -1,11 +1,12 @@
 import { useId, useState } from 'react'
 import type { AppEntry } from '../data/types'
+import type { TopicKey } from '../i18n/messages'
+import { useI18n } from '../i18n/useI18n'
 import { copyText } from '../lib/clipboard'
 import { emailAsText, mailtoHref, type Email } from '../lib/mailto'
 import { Button, ExternalButton } from './Button'
 
-const TOPICS = ['Bug report', 'Question', 'Feature idea', 'Privacy request'] as const
-type Topic = (typeof TOPICS)[number]
+const TOPICS: TopicKey[] = ['bug', 'question', 'idea', 'privacy']
 
 const GENERAL = 'general'
 
@@ -24,8 +25,10 @@ const labelClasses = 'font-mono text-[11px] leading-none font-medium tracking-[.
 /** Composes a support email in the browser. This site can't send mail, so the visitor copies it or opens it in their mail app. */
 export function MessageBuilder({ apps, fallbackEmail, fixedApp }: MessageBuilderProps) {
   const id = useId()
+  const { t } = useI18n()
+  const text = t.message
   const [slug, setSlug] = useState(fixedApp?.slug ?? GENERAL)
-  const [topic, setTopic] = useState<Topic>('Bug report')
+  const [topic, setTopic] = useState<TopicKey>('bug')
   const [device, setDevice] = useState('')
   const [osVersion, setOsVersion] = useState('')
   const [appVersion, setAppVersion] = useState(fixedApp?.version ?? '')
@@ -36,14 +39,14 @@ export function MessageBuilder({ apps, fallbackEmail, fixedApp }: MessageBuilder
   const app = fixedApp ?? apps.find((candidate) => candidate.slug === slug)
   const email: Email = {
     to: app?.supportEmail ?? fallbackEmail,
-    subject: `[${app?.name ?? 'GenarApps'}] ${topic}`,
+    subject: `[${app?.name ?? 'GenarApps'}] ${text.topics[topic]}`,
     body: [
       message.trim(),
       '',
       '---',
-      `App: ${app ? `${app.name}${appVersion ? ` ${appVersion}` : ''}` : 'General'}`,
-      `Device: ${device.trim() || 'not given'}`,
-      `System version: ${osVersion.trim() || 'not given'}`,
+      `${text.app}: ${app ? `${app.name}${appVersion ? ` ${appVersion}` : ''}` : text.general}`,
+      `${text.device}: ${device.trim() || text.notGiven}`,
+      `${text.systemVersion}: ${osVersion.trim() || text.notGiven}`,
     ].join('\n'),
   }
   const hasMessage = message.trim().length > 0
@@ -58,8 +61,8 @@ export function MessageBuilder({ apps, fallbackEmail, fixedApp }: MessageBuilder
 
   async function handleCopy() {
     if (!requireMessage()) return
-    const copied = await copyText(emailAsText(email))
-    setStatus(copied ? `Copied. Paste it into a new email to ${email.to}.` : 'Your browser blocked copying. Select the preview text and copy it by hand.')
+    const copied = await copyText(emailAsText(email, text.emailLabels))
+    setStatus(copied ? text.copied(email.to) : text.blocked)
   }
 
   function handleAppChange(value: string) {
@@ -73,7 +76,7 @@ export function MessageBuilder({ apps, fallbackEmail, fixedApp }: MessageBuilder
         {!fixedApp && (
           <div className="grid gap-2">
             <label htmlFor={`${id}-app`} className={labelClasses}>
-              App
+              {text.app}
             </label>
             <select id={`${id}-app`} value={slug} onChange={(event) => handleAppChange(event.target.value)} className={fieldClasses}>
               {apps.map((candidate) => (
@@ -81,23 +84,25 @@ export function MessageBuilder({ apps, fallbackEmail, fixedApp }: MessageBuilder
                   {candidate.name}
                 </option>
               ))}
-              <option value={GENERAL}>Something else</option>
+              <option value={GENERAL}>{text.somethingElse}</option>
             </select>
           </div>
         )}
         <div className="grid gap-2">
           <label htmlFor={`${id}-topic`} className={labelClasses}>
-            Topic
+            {text.topic}
           </label>
-          <select id={`${id}-topic`} value={topic} onChange={(event) => setTopic(event.target.value as Topic)} className={fieldClasses}>
+          <select id={`${id}-topic`} value={topic} onChange={(event) => setTopic(event.target.value as TopicKey)} className={fieldClasses}>
             {TOPICS.map((option) => (
-              <option key={option}>{option}</option>
+              <option key={option} value={option}>
+                {text.topics[option]}
+              </option>
             ))}
           </select>
         </div>
         <div className="grid gap-2">
           <label htmlFor={`${id}-device`} className={labelClasses}>
-            Device
+            {text.device}
           </label>
           <input
             id={`${id}-device`}
@@ -110,7 +115,7 @@ export function MessageBuilder({ apps, fallbackEmail, fixedApp }: MessageBuilder
         </div>
         <div className="grid gap-2">
           <label htmlFor={`${id}-os`} className={labelClasses}>
-            System version
+            {text.systemVersion}
           </label>
           <input
             id={`${id}-os`}
@@ -124,7 +129,7 @@ export function MessageBuilder({ apps, fallbackEmail, fixedApp }: MessageBuilder
         {app && (
           <div className="grid gap-2">
             <label htmlFor={`${id}-version`} className={labelClasses}>
-              App version
+              {text.appVersion}
             </label>
             <input
               id={`${id}-version`}
@@ -140,7 +145,7 @@ export function MessageBuilder({ apps, fallbackEmail, fixedApp }: MessageBuilder
 
       <div className="grid gap-2">
         <label htmlFor={`${id}-message`} className={labelClasses}>
-          Message
+          {text.message}
         </label>
         <textarea
           id={`${id}-message`}
@@ -153,30 +158,30 @@ export function MessageBuilder({ apps, fallbackEmail, fixedApp }: MessageBuilder
           required
           aria-invalid={showError || undefined}
           aria-describedby={showError ? errorId : undefined}
-          placeholder="What happened, and what did you tap right before it?"
+          placeholder={text.placeholder}
           className={`${fieldClasses} resize-y leading-relaxed`}
         />
         {showError && (
           <p id={errorId} className="text-[14px] font-semibold text-ink">
-            Write a few words about the problem first.
+            {text.required}
           </p>
         )}
       </div>
 
       <div className="grid gap-2">
         <p className={labelClasses} id={`${id}-preview-label`}>
-          Preview
+          {text.preview}
         </p>
         <pre
           aria-labelledby={`${id}-preview-label`}
           className="surface max-h-64 overflow-auto border-3 border-dashed border-line bg-panel p-3.5 font-mono text-[13px] leading-relaxed whitespace-pre-wrap text-ink"
         >
-          {emailAsText(email)}
+          {emailAsText(email, text.emailLabels)}
         </pre>
       </div>
 
       <div className="flex flex-wrap items-center gap-3">
-        <Button onClick={handleCopy}>Copy message</Button>
+        <Button onClick={handleCopy}>{text.copyMessage}</Button>
         <ExternalButton
           tone="ghost"
           href={mailtoHref(email)}
@@ -184,7 +189,7 @@ export function MessageBuilder({ apps, fallbackEmail, fixedApp }: MessageBuilder
             if (!requireMessage()) event.preventDefault()
           }}
         >
-          Open in mail app
+          {t.copy.openInMail}
         </ExternalButton>
       </div>
       <p role="status" className="min-h-[1.2em] font-mono text-[12px] text-fern">

@@ -12,6 +12,19 @@ import { PrivacyPage } from './pages/PrivacyPage'
 import { SitePrivacyPage } from './pages/SitePrivacyPage'
 import { SupportPage } from './pages/SupportPage'
 
+/** Every page. English pages live at the root and Spanish pages under /es, with the same paths. */
+function pages(): RouteObject[] {
+  return [
+    { index: true, element: <HomePage /> },
+    { path: 'apps/:slug', element: <AppPage /> },
+    { path: 'apps/:slug/privacy', element: <PrivacyPage /> },
+    { path: 'apps/:slug/support', element: <AppSupportPage /> },
+    { path: 'support', element: <SupportPage /> },
+    { path: 'privacy', element: <SitePrivacyPage /> },
+    { path: '*', element: <NotFoundPage /> },
+  ]
+}
+
 export const routes: RouteObject[] = [
   {
     id: ROOT_ROUTE_ID,
@@ -23,15 +36,7 @@ export const routes: RouteObject[] = [
     children: [
       {
         errorElement: <PageErrorPage />,
-        children: [
-          { index: true, element: <HomePage /> },
-          { path: 'apps/:slug', element: <AppPage /> },
-          { path: 'apps/:slug/privacy', element: <PrivacyPage /> },
-          { path: 'apps/:slug/support', element: <AppSupportPage /> },
-          { path: 'support', element: <SupportPage /> },
-          { path: 'privacy', element: <SitePrivacyPage /> },
-          { path: '*', element: <NotFoundPage /> },
-        ],
+        children: [{ path: 'es', children: pages() }, ...pages()],
       },
     ],
   },

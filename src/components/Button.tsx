@@ -1,5 +1,6 @@
 import type { AnchorHTMLAttributes, ButtonHTMLAttributes } from 'react'
 import { Link, type LinkProps } from 'react-router'
+import { useI18n } from '../i18n/useI18n'
 import { buttonClasses, type ButtonSize, type ButtonTone } from '../lib/buttonStyles'
 
 interface StyleProps {
@@ -19,6 +20,7 @@ export function ButtonLink({ tone, size, className, ...rest }: StyleProps & Link
 /** Link to another website or a mailto: address, styled as a button. */
 export function ExternalButton({ tone, size, className, href, children, ...rest }: StyleProps & AnchorHTMLAttributes<HTMLAnchorElement>) {
   const isWeb = href?.startsWith('http')
+  const { t } = useI18n()
   return (
     <a
       href={href}
@@ -27,7 +29,7 @@ export function ExternalButton({ tone, size, className, href, children, ...rest 
       {...rest}
     >
       {children}
-      {isWeb && <span className="sr-only"> (opens in a new tab)</span>}
+      {isWeb && <span className="sr-only">{t.opensInNewTab}</span>}
     </a>
   )
 }

@@ -1,5 +1,6 @@
 import { Fragment } from 'react'
 import { Link } from 'react-router'
+import { useI18n } from '../i18n/useI18n'
 
 export interface Crumb {
   label: string
@@ -8,8 +9,9 @@ export interface Crumb {
 
 /** "Apps / Medically / Privacy" trail. The last crumb is the current page. */
 export function Breadcrumbs({ trail }: { trail: Crumb[] }) {
+  const { t } = useI18n()
   return (
-    <nav aria-label="Breadcrumb" className="font-mono text-[12px] tracking-[.08em] uppercase">
+    <nav aria-label={t.breadcrumb} className="font-mono text-[12px] tracking-[.08em] uppercase">
       <ol className="flex flex-wrap items-center gap-x-2 gap-y-1">
         {trail.map((crumb, index) => (
           <Fragment key={crumb.label}>

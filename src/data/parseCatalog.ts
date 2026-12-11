@@ -14,14 +14,19 @@ import {
   type StoreLinks,
 } from './types'
 
-/** Thrown when apps.json does not match the expected shape. The message names the bad field. */
+/** Thrown when apps.json or apps.es.json does not match the expected shape. The message names the bad field. */
 export class CatalogError extends Error {
   readonly path: string
+  readonly problem: string
+  /** The file in public/ that has the mistake. */
+  readonly file: string
 
-  constructor(path: string, problem: string) {
+  constructor(path: string, problem: string, file = 'apps.json') {
     super(`${path} ${problem}`)
     this.name = 'CatalogError'
     this.path = path
+    this.problem = problem
+    this.file = file
   }
 }
 
@@ -32,14 +37,14 @@ const ISO_DATE = /^\d{4}-\d{2}-\d{2}$/
 const EMAIL = /^[^\s@]+@[^\s@]+\.[^\s@]+$/
 const ANCHOR = /^[a-z0-9-]+$/
 
-function object(value: unknown, path: string): Json {
+export function object(value: unknown, path: string): Json {
   if (typeof value !== 'object' || value === null || Array.isArray(value)) {
     throw new CatalogError(path, 'must be an object')
   }
   return value as Json
 }
 
-function string(value: unknown, path: string): string {
+export function string(value: unknown, path: string): string {
   if (typeof value !== 'string' || value.trim() === '') {
     throw new CatalogError(path, 'must be a non-empty string')
   }
@@ -60,12 +65,12 @@ function oneOf<T extends string>(value: unknown, path: string, options: readonly
   return text as T
 }
 
-function list<T>(value: unknown, path: string, read: (item: unknown, path: string) => T): T[] {
+export function list<T>(value: unknown, path: string, read: (item: unknown, path: string) => T): T[] {
   if (!Array.isArray(value)) throw new CatalogError(path, 'must be an array')
   return value.map((item, index) => read(item, `${path}[${index}]`))
 }
 
-function optionalList<T>(value: unknown, path: string, read: (item: unknown, path: string) => T): T[] {
+export function optionalList<T>(value: unknown, path: string, read: (item: unknown, path: string) => T): T[] {
   return value === undefined ? [] : list(value, path, read)
 }
 
@@ -83,7 +88,7 @@ function readSite(value: unknown): SiteInfo {
   }
 }
 
-function readPlatform(value: unknown, path: string): PlatformSupport {
+export function readPlatform(value: unknown, path: string): PlatformSupport {
   const platform = object(value, path)
   return {
     device: oneOf(platform.device, `${path}.device`, DEVICES),
@@ -119,7 +124,7 @@ function readSection(value: unknown, path: string): PrivacySection {
   return result
 }
 
-function readPrivacy(value: unknown, path: string): PrivacyPolicy {
+export function readPrivacy(value: unknown, path: string): PrivacyPolicy {
   const privacy = object(value, path)
   const sections = list(privacy.sections, `${path}.sections`, readSection)
   const ids = new Set<string>()
@@ -135,7 +140,7 @@ function readPrivacy(value: unknown, path: string): PrivacyPolicy {
   }
 }
 
-function readFaq(value: unknown, path: string): FaqEntry {
+export function readFaq(value: unknown, path: string): FaqEntry {
   const entry = object(value, path)
   return { question: string(entry.question, `${path}.question`), answer: string(entry.answer, `${path}.answer`) }
 }

@@ -1,7 +1,8 @@
 import { Link } from 'react-router'
 import type { AppEntry } from '../data/types'
 import { cx } from '../lib/cx'
-import { DEVICE_LABELS, STATUS_LABELS } from '../lib/format'
+import { useI18n } from '../i18n/useI18n'
+import { DEVICE_LABELS } from '../lib/format'
 import { AppIcon } from './AppIcon'
 import { TONE_CLASSES } from '../lib/tones'
 import { Sticker } from './Sticker'
@@ -9,6 +10,7 @@ import { Tag } from './Tag'
 
 /** Catalog card. The whole card is clickable through the stretched title link. */
 export function AppCard({ app }: { app: AppEntry }) {
+  const { t, to } = useI18n()
   return (
     <article
       className={cx(
@@ -27,15 +29,15 @@ export function AppCard({ app }: { app: AppEntry }) {
       >
         <AppIcon app={app} size="md" />
         {app.isNew ? (
-          <Sticker label="NEW" tone={app.accent === 'sky' ? 'mint' : 'sky'} />
+          <Sticker label={t.newSticker} tone={app.accent === 'sky' ? 'mint' : 'sky'} />
         ) : (
-          app.status !== 'available' && <Tag tone="panel">{STATUS_LABELS[app.status]}</Tag>
+          app.status !== 'available' && <Tag tone="panel">{t.status[app.status]}</Tag>
         )}
       </div>
       <div className="grid content-start gap-2 px-4 pt-3.5 pb-4">
         <h3 className="text-[20px] leading-tight font-extrabold">
           <Link
-            to={`/apps/${app.slug}`}
+            to={to(`/apps/${app.slug}`)}
             className="no-underline outline-none after:absolute after:inset-0 after:content-[''] group-hover:underline"
           >
             {app.name}

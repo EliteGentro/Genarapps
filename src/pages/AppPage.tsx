@@ -8,7 +8,8 @@ import { Panel } from '../components/Panel'
 import { ScreenshotStrip } from '../components/ScreenshotStrip'
 import { Tag } from '../components/Tag'
 import { useAppFromParams, useCatalog } from '../data/useCatalog'
-import { DEVICE_LABELS, STATUS_LABELS, formatDate } from '../lib/format'
+import { useI18n } from '../i18n/useI18n'
+import { DEVICE_LABELS, formatDate } from '../lib/format'
 import { mailtoHref } from '../lib/mailto'
 import { usePageMeta } from '../lib/usePageMeta'
 import { NotFoundPage } from './NotFoundPage'
@@ -16,27 +17,29 @@ import { NotFoundPage } from './NotFoundPage'
 export function AppPage() {
   const app = useAppFromParams()
   const { site } = useCatalog()
-  usePageMeta(app?.name ?? 'App not found', app ? `${app.name}: ${app.tagline}` : undefined)
+  const { locale, t, to } = useI18n()
+  const text = t.app
+  usePageMeta(app?.name ?? text.notFound, app ? `${app.name}: ${app.tagline}` : undefined)
 
   if (!app) return <NotFoundPage />
 
   const storeLinks = [
     app.links.appStore && { label: 'App Store', href: app.links.appStore },
     app.links.googlePlay && { label: 'Google Play', href: app.links.googlePlay },
-    app.links.website && { label: 'Website', href: app.links.website },
+    app.links.website && { label: text.website, href: app.links.website },
   ].filter((link): link is { label: string; href: string } => Boolean(link))
 
   const details = [
-    { label: 'Version', value: app.version },
+    { label: text.version, value: app.version },
     ...app.platforms.map((platform) => ({ label: DEVICE_LABELS[platform.device], value: platform.requires })),
-    { label: 'Category', value: app.category },
-    ...(app.languages.length > 0 ? [{ label: 'Languages', value: app.languages.join(', ') }] : []),
-    { label: 'Status', value: STATUS_LABELS[app.status] },
+    { label: text.category, value: app.category },
+    ...(app.languages.length > 0 ? [{ label: text.languages, value: app.languages.join(', ') }] : []),
+    { label: text.status, value: t.status[app.status] },
   ]
 
   return (
     <Container className="grid gap-10">
-      <Breadcrumbs trail={[{ label: 'Apps', to: '/' }, { label: app.name }]} />
+      <Breadcrumbs trail={[{ label: t.layout.apps, to: to('/') }, { label: app.name }]} />
 
       <Panel as="header" tone={app.accent} halftone padding="lg" className="grid items-center gap-6 sm:grid-cols-[auto_minmax(0,1fr)] sm:gap-8">
         <AppIcon app={app} size="lg" />
@@ -46,7 +49,7 @@ export function AppPage() {
             {app.name}
           </h1>
           <p className="max-w-[52ch] text-[18px] leading-snug font-semibold">{app.tagline}</p>
-          <ul aria-label="Facts" className="flex flex-wrap gap-2">
+          <ul aria-label={text.facts} className="flex flex-wrap gap-2">
             {app.platforms.map((platform) => (
               <li key={platform.device}>
                 <Tag>{DEVICE_LABELS[platform.device]}</Tag>
@@ -60,7 +63,7 @@ export function AppPage() {
             </li>
             {app.status !== 'available' && (
               <li>
-                <Tag tone={app.accent === 'mint' ? 'sky' : 'mint'}>{STATUS_LABELS[app.status]}</Tag>
+                <Tag tone={app.accent === 'mint' ? 'sky' : 'mint'}>{t.status[app.status]}</Tag>
               </li>
             )}
           </ul>
@@ -70,11 +73,11 @@ export function AppPage() {
                 {link.label}
               </ExternalButton>
             ))}
-            <ButtonLink to={`/apps/${app.slug}/privacy`} tone="ghost">
-              Privacy policy
+            <ButtonLink to={to(`/apps/${app.slug}/privacy`)} tone="ghost">
+              {text.privacyPolicy}
             </ButtonLink>
-            <ButtonLink to={`/apps/${app.slug}/support`} tone="ghost">
-              Get support
+            <ButtonLink to={to(`/apps/${app.slug}/support`)} tone="ghost">
+              {text.getSupport}
             </ButtonLink>
           </div>
         </div>
@@ -83,21 +86,21 @@ export function AppPage() {
       {app.screenshots.length > 0 && (
         <section aria-labelledby="shots-title" className="grid gap-3">
           <h2 id="shots-title" className="font-mono text-[12px] font-medium tracking-[.12em] text-muted uppercase">
-            Screenshots · {app.screenshots.length}
+            {text.screenshots(app.screenshots.length)}
           </h2>
           <ScreenshotStrip app={app} />
         </section>
       )}
 
       <div className="grid items-start gap-gutter lg:grid-cols-[minmax(0,1.7fr)_minmax(0,1fr)]">
-        <Panel as="section" caption="About" captionTone="plain" aria-label={`About ${app.name}`} className="grid gap-7">
+        <Panel as="section" caption={text.about} captionTone="plain" aria-label={text.aboutApp(app.name)} className="grid gap-7">
           <div className="prose-comic text-[17px] leading-relaxed">
             {app.description.map((paragraph) => (
               <p key={paragraph}>{paragraph}</p>
             ))}
           </div>
           <div className="grid gap-4">
-            <h2 className="text-[20px] leading-tight font-extrabold">What you can do</h2>
+            <h2 className="text-[20px] leading-tight font-extrabold">{text.whatYouCanDo}</h2>
             <ul className="square-list [--bullet:var(--mint)]">
               {app.features.map((feature) => (
                 <li key={feature}>
@@ -109,8 +112,8 @@ export function AppPage() {
         </Panel>
 
         <div className="grid gap-gutter">
-          <Panel as="section" caption={`Privacy · ${formatDate(app.privacy.updated)}`} aria-label="Privacy at a glance" className="grid gap-4">
-            <h2 className="text-[20px] leading-tight font-extrabold">Privacy at a glance</h2>
+          <Panel as="section" caption={text.privacyCaption(formatDate(app.privacy.updated, locale))} aria-label={text.privacyGlance} className="grid gap-4">
+            <h2 className="text-[20px] leading-tight font-extrabold">{text.privacyGlance}</h2>
             {app.privacy.glance.length > 0 && (
               <dl className="grid">
                 {app.privacy.glance.map((item) => (
@@ -121,12 +124,12 @@ export function AppPage() {
                 ))}
               </dl>
             )}
-            <ButtonLink to={`/apps/${app.slug}/privacy`} tone="mint" size="sm" className="w-fit">
-              Read the full policy
+            <ButtonLink to={to(`/apps/${app.slug}/privacy`)} tone="mint" size="sm" className="w-fit">
+              {text.readPolicy}
             </ButtonLink>
           </Panel>
 
-          <Panel as="section" caption="Details" captionTone="plain" aria-label="Details">
+          <Panel as="section" caption={text.details} captionTone="plain" aria-label={text.details}>
             <dl className="grid">
               {details.map((item) => (
                 <div
@@ -142,22 +145,19 @@ export function AppPage() {
         </div>
       </div>
 
-      <Panel as="section" tone="paper" caption="Support" captionTone="sky" aria-label="Support" className="grid gap-6 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)] lg:items-start">
+      <Panel as="section" tone="paper" caption={text.support} captionTone="sky" aria-label={text.support} className="grid gap-6 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)] lg:items-start">
         <div className="grid content-start gap-4">
-          <h2 className="text-[22px] leading-tight font-extrabold">Something not working?</h2>
-          <Bubble tone="panel">
-            Tell me your device, the app version and what you tapped right before it happened. I reply within{' '}
-            {site.responseTime}.
-          </Bubble>
+          <h2 className="text-[22px] leading-tight font-extrabold">{text.notWorking}</h2>
+          <Bubble tone="panel">{text.supportBubble(site.responseTime)}</Bubble>
         </div>
         <div className="grid gap-4">
           <CopyField
-            label="Support email"
+            label={t.copy.supportEmail}
             value={app.supportEmail}
-            mailto={mailtoHref({ to: app.supportEmail, subject: `[${app.name}] Support`, body: '' })}
+            mailto={mailtoHref({ to: app.supportEmail, subject: t.message.supportSubject(app.name), body: '' })}
           />
-          <ButtonLink to={`/apps/${app.slug}/support`} tone="sky" className="w-fit">
-            Write a support message
+          <ButtonLink to={to(`/apps/${app.slug}/support`)} tone="sky" className="w-fit">
+            {t.home.writeSupport}
           </ButtonLink>
         </div>
       </Panel>

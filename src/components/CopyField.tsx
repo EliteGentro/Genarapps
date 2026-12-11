@@ -1,4 +1,5 @@
 import { useId, useRef, useState } from 'react'
+import { useI18n } from '../i18n/useI18n'
 import { copyText, selectContents } from '../lib/clipboard'
 import { cx } from '../lib/cx'
 import { Button, ExternalButton } from './Button'
@@ -16,13 +17,14 @@ export function CopyField({ label, value, mailto, className }: CopyFieldProps) {
   const id = useId()
   const textRef = useRef<HTMLSpanElement>(null)
   const [status, setStatus] = useState('')
+  const { t } = useI18n()
 
   async function handleCopy() {
     if (await copyText(value)) {
-      setStatus(`Copied ${value}`)
+      setStatus(t.copy.copied(value))
     } else if (textRef.current) {
       selectContents(textRef.current)
-      setStatus('Selected. Press Cmd+C or Ctrl+C to copy.')
+      setStatus(t.copy.selected)
     }
   }
 
@@ -39,11 +41,11 @@ export function CopyField({ label, value, mailto, className }: CopyFieldProps) {
           {value}
         </span>
         <Button size="sm" tone="sky" onClick={handleCopy} aria-describedby={`${id}-label`}>
-          Copy
+          {t.copy.button}
         </Button>
         {mailto && (
           <ExternalButton size="sm" tone="ghost" href={mailto}>
-            Open in mail app
+            {t.copy.openInMail}
           </ExternalButton>
         )}
       </div>

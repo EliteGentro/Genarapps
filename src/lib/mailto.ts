@@ -11,7 +11,7 @@ export function mailtoHref({ to, subject, body }: Email): string {
   return `mailto:${to}?${params.join('&')}`
 }
 
-/** Plain-text version of the email for the clipboard. */
-export function emailAsText({ to, subject, body }: Email): string {
-  return `To: ${to}\nSubject: ${subject}\n\n${body}`
+/** Plain-text version of the email for the clipboard. `labels` names the To and Subject lines. */
+export function emailAsText({ to, subject, body }: Email, labels = { to: 'To', subject: 'Subject' }): string {
+  return `${labels.to}: ${to}\n${labels.subject}: ${subject}\n\n${body}`
 }
