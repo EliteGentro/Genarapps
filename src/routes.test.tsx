@@ -37,6 +37,7 @@ describe('home page', () => {
       '/apps/medically',
       '/apps/offlineplays',
       '/apps/isellsomething',
+      '/apps/minutey',
     ])
     expect(screen.getAllByText('elitegentro@gmail.com').length).toBeGreaterThan(0)
     expect(document.title).toBe('GenarApps · Small apps, straight answers')
@@ -47,7 +48,7 @@ describe('app page', () => {
   it('shows the app, its screenshots and links to privacy and support', async () => {
     renderAt('/apps/medically')
     expect(await screen.findByRole('heading', { level: 1, name: 'Medically' })).toBeInTheDocument()
-    expect(screen.getByRole('list', { name: 'Medically screenshots' }).children).toHaveLength(5)
+    expect(screen.getByRole('list', { name: 'Medically screenshots' }).children).toHaveLength(8)
     expect(screen.getAllByRole('link', { name: 'Privacy policy' })[0]).toHaveAttribute('href', '/apps/medically/privacy')
     expect(screen.getByRole('link', { name: 'Get support' })).toHaveAttribute('href', '/apps/medically/support')
     expect(screen.getByText('English, Spanish')).toBeInTheDocument()
@@ -150,6 +151,7 @@ describe('Spanish pages', () => {
       '/es/apps/medically',
       '/es/apps/offlineplays',
       '/es/apps/isellsomething',
+      '/es/apps/minutey',
     ])
     expect(document.documentElement.lang).toBe('es')
     expect(document.title).toBe('GenarApps · Apps pequeñas, respuestas claras')

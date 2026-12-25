@@ -230,9 +230,9 @@
       "name": "Medically",
       "tagline": "Your medical records, private and offline.",
       "description": [
-        "Medically keeps your lab results, doctor visits, medications and conditions in one place on your iPhone or iPad. It works fully offline: there is no account, no server and no sync.",
-        "Scan or import lab results, dictate visit notes that are transcribed on your device, track prescriptions and their schedules, and group everything by condition so you can share exactly what a doctor needs.",
-        "Medically keeps records. It doesn’t give medical advice, so always talk to a health professional about your health."
+        "Medically keeps your lab results, medications, visits and conditions in one place on your iPhone or iPad. It works offline: there is no account and no server.",
+        "Scan or import lab results, fill in a prescription from a photo, dictate visit notes and see everything on a timeline. At a visit, show a doctor only the records you choose, for as long as you choose.",
+        "Medically keeps records. It doesn’t interpret results, diagnose or give medical advice, so always talk to a health professional about your health."
       ],
       "accent": "sky",
       "status": "coming-soon",
@@ -253,50 +253,67 @@
         }
       ],
       "features": [
-        "Import lab results as PDFs or photos from Files, Photos, the document scanner or the share sheet, and tag them",
-        "Log visits and symptoms by typing or dictating. Speech is transcribed on your device",
-        "Track medications with dose, form, schedule and the dates you took them",
-        "Link records to a condition, merge conditions, and share everything for one condition at once",
-        "Keep a health profile with blood type, allergies, height and weight history and an emergency contact, with optional import from Apple Health",
-        "Lock the app with Face ID or your passcode, and make a full backup you can restore later"
+        "Import lab results as PDFs, photos or scans, and see the numbers you copy from them over time",
+        "Track medications with dose, schedule and dates, with reminders that never show the medication’s name",
+        "Fill in a prescription from a photo or PDF, read on your device and checked by you",
+        "See conditions, medications, visits and tests on a timeline or a calendar, and search all of them",
+        "Keep questions for your doctor and a one-page summary for the visit",
+        "Show chosen records to a doctor on your device or on theirs nearby, with a time limit",
+        "Keep each family member’s records apart, and copy chosen records to a nearby device you trust",
+        "Lock the app with Face ID or your passcode, and save backups encrypted with your password"
       ],
       "icon": "/apps/medically/icon.png",
       "screenshots": [
         {
           "src": "/apps/medically/screenshots/01.png",
-          "caption": "Lab results",
-          "alt": "Medically screenshot: a list of imported lab results with tags"
+          "caption": "Your records",
+          "alt": "Medically screenshot: visit history and the profile, under the headline “Your medical records, all in one place.”"
         },
         {
           "src": "/apps/medically/screenshots/02.png",
-          "caption": "History",
-          "alt": "Medically screenshot: medical visits and symptom notes"
+          "caption": "Lab results",
+          "alt": "Medically screenshot: the lab results list and a thyroid panel, under the headline “Every result, easy to find.”"
         },
         {
           "src": "/apps/medically/screenshots/03.png",
-          "caption": "Medications",
-          "alt": "Medically screenshot: a medication with its dose and schedule"
+          "caption": "Values",
+          "alt": "Medically screenshot: one lab value as a line over two years, under the headline “Your numbers over time.”"
         },
         {
           "src": "/apps/medically/screenshots/04.png",
-          "caption": "Conditions",
-          "alt": "Medically screenshot: records linked to one condition"
+          "caption": "Medications",
+          "alt": "Medically screenshot: the medication list and a prescription filled in from paper, under the headline “From paper to your list.”"
         },
         {
           "src": "/apps/medically/screenshots/05.png",
-          "caption": "Profile",
-          "alt": "Medically screenshot: the health profile with blood type and allergies"
+          "caption": "Timeline",
+          "alt": "Medically screenshot: the timeline and the calendar, under the headline “See what happened, and when.”"
+        },
+        {
+          "src": "/apps/medically/screenshots/06.png",
+          "caption": "Your next visit",
+          "alt": "Medically screenshot: questions for the doctor and the one-page summary, under the headline “Walk in prepared.”"
+        },
+        {
+          "src": "/apps/medically/screenshots/07.png",
+          "caption": "Show a doctor",
+          "alt": "Medically screenshot: choosing which records a doctor can see, under the headline “Show only what you choose.”"
+        },
+        {
+          "src": "/apps/medically/screenshots/08.png",
+          "caption": "Privacy",
+          "alt": "Medically screenshot: no account, no internet needed, no ads or tracking, Face ID lock and encrypted backups, under the headline “Private from the start.”"
         }
       ],
       "supportEmail": "elitegentro@gmail.com",
       "links": {},
       "privacy": {
-        "updated": "2026-10-06",
+        "updated": "2026-12-24",
         "summary": [
-          "Medically doesn’t collect any data. Your health records never reach me or any server.",
-          "Everything is stored on your device, and you can lock the app with Face ID or your passcode.",
-          "Dictation is transcribed on your device, and the recording is deleted right after.",
-          "Your records leave your device only when you share, export or back them up yourself."
+          "Medically doesn’t collect any data. Your records never reach me or any server.",
+          "Records are stored on your device and left out of its iCloud and computer backups.",
+          "Records leave your device only when you decide: when you show them to a doctor, copy them to a device you trust, export them or save a backup.",
+          "Backups are encrypted with a password you choose."
         ],
         "glance": [
           {
@@ -309,7 +326,11 @@
           },
           {
             "label": "Where data lives",
-            "value": "On your device only"
+            "value": "On your device"
+          },
+          {
+            "label": "Shared with",
+            "value": "Only who you choose"
           },
           {
             "label": "Account",
@@ -339,31 +360,29 @@
             "id": "on-your-device",
             "title": "What stays on your device",
             "paragraphs": [
-              "Medically saves the records you create on your device:"
+              "Medically saves what you add on your device:"
             ],
             "items": [
-              "Lab results and other files you import, with their tags.",
-              "Visits, symptom notes and dictated text.",
-              "Medications and prescriptions, with dose, form, schedule and dates.",
-              "Conditions and the records linked to them.",
-              "Your health profile: birth date, sex, blood type, height and weight history, allergies and emergency contact.",
-              "App settings, such as whether the app lock is on."
+              "People, conditions, medications, prescriptions, lab results, visits, symptoms and notes.",
+              "Files you import or scan.",
+              "Your profile: birth date, sex, blood type, height, weight, allergies and emergency contact.",
+              "App settings, such as the app lock and reminders. A reminder never shows the medication’s name."
             ]
           },
           {
             "id": "storage",
             "title": "How it’s stored",
             "paragraphs": [
-              "Imported files are saved with iOS’s strongest file protection, so they can’t be read while your device is locked. They also appear in Medically’s folder in the Files app on your device.",
-              "This information is included in your device’s own backups (for example iCloud Backup, if you have it turned on), which Apple handles under its own privacy policy. Medically doesn’t sync it anywhere else."
+              "Your device encrypts records and files while it’s locked. They aren’t visible in the Files app and are left out of iCloud and computer backups of the device.",
+              "This means that if you lose the device, you lose the records unless you saved a Medically backup or copied them to another device."
             ]
           },
           {
             "id": "apple-health",
             "title": "Apple Health",
             "paragraphs": [
-              "If you allow it, Medically reads your birth date, sex, blood type, height and weight from Apple Health to fill in your profile. It only reads; it never writes to Apple Health.",
-              "Health data is used only inside the app. It is never used for advertising and never shared with anyone. You can turn off access at any time in Settings › Privacy & Security › Health."
+              "If you allow it, Medically reads your birth date, sex, blood type, height and weight from Apple Health to fill in your profile. It never writes to Apple Health.",
+              "This information is never used for advertising, and nobody gets it unless you choose to show or send it. You can turn off access at any time in Settings › Privacy & Security › Health."
             ]
           },
           {
@@ -373,47 +392,62 @@
               "Medically asks for each permission only when you use the feature that needs it. You can change them in your device’s Settings at any time."
             ],
             "items": [
-              "Camera: to scan paper lab results with the document scanner.",
-              "Microphone: to dictate notes. A speech model built into the app transcribes the audio on your device, and the recording is deleted as soon as it’s transcribed.",
-              "Contacts: to pick an emergency contact. Medically uses only the contact you choose.",
-              "Face ID: to unlock the app when the app lock is on.",
-              "Health: read-only access, as described above.",
-              "Photos: when you import from Photos, iOS shows a picker and Medically receives only the photos you select."
+              "Camera: to scan lab results and prescriptions.",
+              "Microphone: to dictate notes. A speech model built into the app turns the audio into text on your device, and the recording is deleted right after.",
+              "Local Network: to connect to a nearby doctor’s device or a device you trust, only when you start it.",
+              "Notifications: for medication reminders.",
+              "Face ID: to unlock Medically when its lock is on.",
+              "Health: read-only, as described above.",
+              "Photos and contacts: iOS shows its own picker, and Medically receives only what you select."
+            ]
+          },
+          {
+            "id": "nearby",
+            "title": "Showing records to a doctor and copying them to another device",
+            "paragraphs": [
+              "Nearby devices connect directly to each other with encryption, and nothing passes through the internet or a server. You choose the records each time, and both people confirm a code."
+            ],
+            "items": [
+              "A doctor sees the records until the time is over or you end the visit. Medically saves nothing on the doctor’s device and hides the records from screenshots and recordings, but no app can prevent a photo taken with another camera.",
+              "A device you trust keeps the records you copy to it. You can’t take them back from here."
             ]
           },
           {
             "id": "sharing",
-            "title": "Sharing, exports and backups",
+            "title": "Exports and backups",
             "paragraphs": [
-              "Your records leave your device only when you choose to send them:"
-            ],
-            "items": [
-              "Sharing: you can share a record, or everything linked to a condition, as text and files through the iOS share sheet. Medically shows a notice first. Where it goes next is up to the app or person you pick.",
-              "Backup files: Settings can create a full .medicallybackup file. This file is not encrypted, so anyone who gets it can read your records. Keep it somewhere private, like your own iCloud Drive or a computer you trust.",
-              "Restoring a backup replaces all the data currently in the app."
+              "Exports open the iOS share sheet, and you decide where they go. Exported PDFs and files aren’t encrypted.",
+              "Backup files are encrypted with your password. I can’t recover that password. Backups made by very early versions weren’t encrypted, so delete any you no longer need."
             ]
           },
           {
             "id": "deleting",
             "title": "Deleting your data",
             "items": [
-              "Delete a single record or attachment inside the app.",
-              "Delete the Medically app to erase all of its data from your device.",
-              "Delete any backup files you exported, since those are separate copies."
+              "Delete a record, a person, or everything at once in Settings › Delete everything.",
+              "Deleting the app also deletes everything in it.",
+              "Copies you exported, or sent to another device, have to be deleted there."
+            ]
+          },
+          {
+            "id": "contact",
+            "title": "Contacting me",
+            "paragraphs": [
+              "If you email me, I use your message only to answer you and to fix problems. Please don’t send medical records."
             ]
           },
           {
             "id": "medical-advice",
             "title": "Not medical advice",
             "paragraphs": [
-              "Medically helps you keep records. It doesn’t diagnose, treat or give medical advice. Always consult a health professional about your health."
+              "Medically helps you keep records. It doesn’t interpret, diagnose, treat or give medical advice, and it isn’t a medical device. Always consult a health professional about your health."
             ]
           },
           {
             "id": "children",
             "title": "Children",
             "paragraphs": [
-              "Medically doesn’t collect personal information from anyone, including children under 13."
+              "Medically doesn’t collect personal information from anyone, including children under 13. A parent can keep a child’s records on their own device."
             ]
           },
           {
@@ -427,24 +461,36 @@
       },
       "faq": [
         {
-          "question": "Does Medically sync between my iPhone and iPad?",
-          "answer": "No. Medically has no sync. To move your records, make a backup in Settings and restore it on the other device."
-        },
-        {
-          "question": "Is the backup file encrypted?",
-          "answer": "No. Anyone who has the file can read it. Keep it somewhere private and delete copies you no longer need."
-        },
-        {
-          "question": "Why does Medically ask for the microphone?",
-          "answer": "Only for dictating notes. Speech is turned into text on your device and the recording is deleted right after."
-        },
-        {
           "question": "Can Medically explain my lab results?",
-          "answer": "No. Medically stores and organizes your records. Ask a health professional to interpret them."
+          "answer": "No. Medically stores and organizes your records. It doesn’t say whether a number is good or bad. Ask your doctor."
+        },
+        {
+          "question": "Does Medically sync between my devices?",
+          "answer": "Not on its own. Settings › Sync with a trusted device copies the records you choose to a device next to you. You start it on both devices each time."
+        },
+        {
+          "question": "What happens if I lose my device?",
+          "answer": "Records aren’t in iCloud, so you need a Medically backup or a copy on another device to get them back. Save a backup in Settings › Backup."
+        },
+        {
+          "question": "I forgot my backup password. Can you recover it?",
+          "answer": "No. Nobody can open a backup without its password. If you still have your records, save a new backup."
+        },
+        {
+          "question": "Can a doctor keep my records?",
+          "answer": "Medically saves nothing on the doctor’s device and hides the records from screenshots. It can’t stop someone from taking a photo with another camera or writing things down."
+        },
+        {
+          "question": "Why can’t I find the other device?",
+          "answer": "Open Medically on both devices, turn on Wi-Fi and Bluetooth, and allow Local Network access in Settings › Privacy & Security › Local Network. Internet isn’t needed."
+        },
+        {
+          "question": "A prescription was read incorrectly. What do I do?",
+          "answer": "Tap the medication to correct it before saving. Always follow the paper and your doctor, not the text that was read."
         },
         {
           "question": "How do I delete everything?",
-          "answer": "Delete the app. There isn’t a single delete-all button yet. Also delete any backup files you exported."
+          "answer": "Settings › Delete everything. Also delete any backups or files you exported."
         }
       ]
     },
@@ -942,6 +988,255 @@
         {
           "question": "Why didn’t I get my daily briefing?",
           "answer": "Check that notifications are allowed for I Sell in iOS Settings. Briefings are scheduled a couple of weeks ahead, so open the app now and then to keep them coming."
+        }
+      ]
+    },
+    {
+      "slug": "minutey",
+      "name": "Minutey",
+      "tagline": "Meeting notes, written on your device.",
+      "description": [
+        "Minutey records meetings, classes and interviews and turns them into text while people talk. It shows who said what, translates as you go and writes a summary at the end.",
+        "The work happens on your device. There is no account and no server, and your recordings stay with you unless you share them."
+      ],
+      "accent": "sky",
+      "status": "coming-soon",
+      "version": "1.0",
+      "category": "Productivity",
+      "platforms": [
+        {
+          "device": "iphone",
+          "requires": "iOS 27.0 or later"
+        },
+        {
+          "device": "ipad",
+          "requires": "iPadOS 27.0 or later"
+        },
+        {
+          "device": "apple-watch",
+          "requires": "watchOS 26.0 or later"
+        }
+      ],
+      "features": [
+        "A live transcript in more than 20 languages, or automatic language detection",
+        "Speaker labels you can rename, with playback from any line",
+        "Live translation, speaker by speaker",
+        "Summaries with decisions, action items and risks, or in a format you write yourself",
+        "Misheard names fixed once for a whole project",
+        "Recording and marking moments from Apple Watch",
+        "Import of audio and video files"
+      ],
+      "icon": "/apps/minutey/icon.png",
+      "screenshots": [
+        {
+          "src": "/apps/minutey/screenshots/01.png",
+          "caption": "Record",
+          "alt": "Minutey screenshot: the project shelf and the recorder with a live transcript and translation, under the headline “Every meeting, on the record.”"
+        },
+        {
+          "src": "/apps/minutey/screenshots/02.png",
+          "caption": "Live transcript",
+          "alt": "Minutey screenshot: a recording in progress, with each speaker’s words appearing as text, under the headline “Watch the words come in.”"
+        },
+        {
+          "src": "/apps/minutey/screenshots/03.png",
+          "caption": "Speakers",
+          "alt": "Minutey screenshot: a saved transcript with Ana, Ben and Chloe each in their own color, under the headline “See who said what.”"
+        },
+        {
+          "src": "/apps/minutey/screenshots/04.png",
+          "caption": "Live translation",
+          "alt": "Minutey screenshot: a live transcript in English above its Spanish translation, under the headline “Follow along in your language.”"
+        },
+        {
+          "src": "/apps/minutey/screenshots/05.png",
+          "caption": "Summary",
+          "alt": "Minutey screenshot: a summary with key decisions, action items and risks, under the headline “Leave with the notes done.”"
+        },
+        {
+          "src": "/apps/minutey/screenshots/06.png",
+          "caption": "Misheard words",
+          "alt": "Minutey screenshot: the name Linen corrected to Lino for the whole project, under the headline “Fix a name once. It stays fixed.”"
+        },
+        {
+          "src": "/apps/minutey/screenshots/07.png",
+          "caption": "Apple Watch",
+          "alt": "Minutey screenshot: Apple Watch recording with two marked moments, next to the session on iPhone, under the headline “Record from your wrist.”"
+        },
+        {
+          "src": "/apps/minutey/screenshots/08.png",
+          "caption": "Privacy",
+          "alt": "Minutey screenshot: no cloud, works offline, no account and no tracking, under the headline “What you say stays with you.”"
+        }
+      ],
+      "supportEmail": "elitegentro@gmail.com",
+      "links": {},
+      "privacy": {
+        "updated": "2026-12-24",
+        "summary": [
+          "Minutey doesn’t collect any data. I can’t hear your recordings or read your transcripts.",
+          "Recordings, transcripts, translations and summaries are made and stored on your devices.",
+          "The internet is used to download models and translation languages, not to process what you record.",
+          "There are no accounts, ads, analytics or tracking.",
+          "Something leaves your devices only when you share it, back up your device or email me."
+        ],
+        "glance": [
+          {
+            "label": "Data collected",
+            "value": "None"
+          },
+          {
+            "label": "Tracking",
+            "value": "None"
+          },
+          {
+            "label": "Where data lives",
+            "value": "On your devices"
+          },
+          {
+            "label": "Account",
+            "value": "Not needed"
+          },
+          {
+            "label": "Internet",
+            "value": "Only to download models"
+          }
+        ],
+        "sections": [
+          {
+            "id": "who",
+            "title": "Who this policy is from",
+            "paragraphs": [
+              "Minutey is made by GenarApps, an independent developer. This policy explains what happens to your information when you use Minutey on iPhone, iPad and Apple Watch. “I” in this policy means the developer."
+            ]
+          },
+          {
+            "id": "information-collected",
+            "title": "Information I collect",
+            "paragraphs": [
+              "None. Minutey has no accounts and no servers, and it contains no analytics, advertising or crash-reporting tools.",
+              "If you’ve turned on Share With App Developers in your device’s Analytics settings, Apple may share anonymous crash reports with me. Apple handles that under its own privacy policy, and you can turn it off at any time."
+            ]
+          },
+          {
+            "id": "on-your-device",
+            "title": "What stays on your devices",
+            "paragraphs": [
+              "To work, Minutey saves this information on your device:"
+            ],
+            "items": [
+              "Audio you record or import.",
+              "Transcripts, speaker names, translations, summaries and marked moments.",
+              "Projects, folders, the context you write for them, and the words you corrected.",
+              "Your settings, and the models you downloaded."
+            ]
+          },
+          {
+            "id": "processing",
+            "title": "How recordings are processed",
+            "paragraphs": [
+              "Transcription, speaker labels and summaries run on your device, with models you download or models built into iOS, such as Apple Intelligence. Translation uses Apple’s Translation feature with languages downloaded to your device.",
+              "Speaker labels tell the voices in one recording apart. Minutey doesn’t keep voiceprints or recognize a person from one recording to the next.",
+              "Transcripts and summaries come from AI models and can be wrong. Check them against the recording."
+            ]
+          },
+          {
+            "id": "downloads",
+            "title": "Downloads",
+            "paragraphs": [
+              "When you download a model, Minutey gets it from Hugging Face, a service that hosts models. Like any website, Hugging Face can see your IP address and which file was requested, and handles that under its own privacy policy. Apple provides the translation languages. Nothing you record or write is part of these requests.",
+              "After that, Minutey works offline."
+            ]
+          },
+          {
+            "id": "watch",
+            "title": "Apple Watch",
+            "paragraphs": [
+              "A recording made on Apple Watch is sent to your own iPhone through Apple’s connection between the two devices. The watch deletes its audio once the iPhone has it. The iPhone sends back the status and a short preview of the summary."
+            ]
+          },
+          {
+            "id": "backups",
+            "title": "Backups",
+            "paragraphs": [
+              "Your recordings and texts are included in your device’s own backups (for example iCloud Backup, if you have it turned on), which Apple handles under its own privacy policy. Downloaded models are left out."
+            ]
+          },
+          {
+            "id": "permissions",
+            "title": "Permissions",
+            "paragraphs": [
+              "Minutey asks for one permission:"
+            ],
+            "items": [
+              "Microphone: to record when you press Record. Recording continues if the screen locks or you switch apps, until you stop it."
+            ]
+          },
+          {
+            "id": "sharing",
+            "title": "Sharing",
+            "paragraphs": [
+              "You can share audio, transcripts and summaries with the share sheet. You choose what to send and to whom, and the app or person that receives it handles it from there."
+            ]
+          },
+          {
+            "id": "other-people",
+            "title": "Recording other people",
+            "paragraphs": [
+              "Recordings can contain other people’s voices. Ask for their permission first. In many places the law requires it."
+            ]
+          },
+          {
+            "id": "deleting",
+            "title": "Deleting your data",
+            "paragraphs": [
+              "Delete a session, folder or project in the app to delete its audio and texts. Deleting Minutey deletes everything it stored on that device."
+            ]
+          },
+          {
+            "id": "contact",
+            "title": "Contacting me",
+            "paragraphs": [
+              "If you email me, I receive your address and what you write or attach, and I use it only to answer you. Please don’t send recordings of other people."
+            ]
+          },
+          {
+            "id": "changes",
+            "title": "Changes to this policy",
+            "paragraphs": [
+              "If Minutey changes how it handles information, I’ll update this page and the date at the top."
+            ]
+          }
+        ]
+      },
+      "faq": [
+        {
+          "question": "Do I need an internet connection?",
+          "answer": "Only to download the models: about 145 MB for the standard transcription model, plus any optional features you choose. After that, Minutey works offline."
+        },
+        {
+          "question": "Why is the Record key locked?",
+          "answer": "Minutey loads the models before it lets you record, so the first words aren’t missed. It takes some seconds, and longer the first time after a download."
+        },
+        {
+          "question": "Why can’t I make a summary?",
+          "answer": "Summaries need Apple Intelligence turned on, or a summary model downloaded in Settings > Models. The smallest one is about 660 MB and needs a device with at least 4 GB of memory."
+        },
+        {
+          "question": "The transcript gets a name wrong. What can I do?",
+          "answer": "Open the session, tap Fix a Misheard Word, select the word and type the right one. Choose Whole Project to use it in the project’s other recordings too."
+        },
+        {
+          "question": "Can I get a more accurate transcript?",
+          "answer": "Choose the language instead of detecting it, put the device close to the people talking, or download a larger transcription model in Settings > Models."
+        },
+        {
+          "question": "Does it record phone calls?",
+          "answer": "No. Minutey records through the microphone of your iPhone, iPad or Apple Watch, and iOS doesn’t let it record calls."
+        },
+        {
+          "question": "Can I record with only my Apple Watch?",
+          "answer": "Yes. The recording stays on the watch until your iPhone is available, and your iPhone then transcribes it."
         }
       ]
     }

@@ -211,11 +211,11 @@
     },
     {
       "slug": "medically",
-      "tagline": "Tus expedientes médicos, privados y sin conexión.",
+      "tagline": "Tu historial médico, privado y sin conexión.",
       "description": [
-        "Medically guarda tus resultados de laboratorio, consultas médicas, medicamentos y padecimientos en un solo lugar en tu iPhone o iPad. Funciona totalmente sin conexión: no hay cuenta, ni servidor, ni sincronización.",
-        "Escanea o importa resultados de laboratorio, dicta notas de consultas que se transcriben en tu dispositivo, lleva el control de tus recetas y sus horarios, y agrupa todo por padecimiento para que puedas compartir exactamente lo que un médico necesita.",
-        "Medically guarda registros. No da consejos médicos, así que siempre habla con un profesional de la salud sobre tu salud."
+        "Medically guarda tus análisis, medicamentos, consultas y condiciones en un solo lugar en tu iPhone o iPad. Funciona sin conexión: no hay cuenta ni servidor.",
+        "Escanea o importa resultados, llena una receta desde una foto, dicta notas de tus consultas y mira todo en una línea del tiempo. En la consulta, muestra al médico solo los registros que elijas, por el tiempo que elijas.",
+        "Medically guarda registros. No interpreta resultados, no diagnostica ni da consejos médicos, así que habla siempre con un profesional de la salud."
       ],
       "category": "Medicina",
       "languages": [
@@ -233,42 +233,56 @@
         }
       ],
       "features": [
-        "Importa resultados de laboratorio como PDF o fotos desde Archivos, Fotos, el escáner de documentos o el menú Compartir, y etiquétalos",
-        "Registra consultas y síntomas escribiendo o dictando. La voz se transcribe en tu dispositivo",
-        "Lleva el control de tus medicamentos con dosis, presentación, horario y las fechas en que los tomaste",
-        "Vincula registros a un padecimiento, combina padecimientos y comparte todo lo de un padecimiento de una sola vez",
-        "Mantén un perfil de salud con tipo de sangre, alergias, historial de estatura y peso y un contacto de emergencia, con importación opcional desde la app Salud",
-        "Bloquea la app con Face ID o tu código, y haz un respaldo completo que puedas restaurar después"
+        "Importa resultados como PDF, foto o escaneo, y mira a lo largo del tiempo los números que copies de ellos",
+        "Lleva tus medicamentos con dosis, horario y fechas, con recordatorios que nunca muestran el nombre del medicamento",
+        "Llena una receta desde una foto o un PDF, leída en tu dispositivo y revisada por ti",
+        "Mira condiciones, medicamentos, consultas y estudios en una línea del tiempo o un calendario, y busca en todos",
+        "Guarda preguntas para tu médico y un resumen de una página para la consulta",
+        "Muestra los registros que elijas a un médico, en tu dispositivo o en el suyo si está cerca, con límite de tiempo",
+        "Guarda por separado los registros de cada familiar y copia los que elijas a un dispositivo cercano de tu confianza",
+        "Bloquea la app con Face ID o tu código, y guarda respaldos cifrados con tu contraseña"
       ],
       "screenshots": [
         {
-          "caption": "Resultados de laboratorio",
-          "alt": "Captura de pantalla de Medically: una lista de resultados de laboratorio importados con etiquetas"
+          "caption": "Tus registros",
+          "alt": "Captura de Medically: el historial de consultas y el perfil, con el título “Tu historial médico, en un solo lugar.”"
         },
         {
-          "caption": "Historial",
-          "alt": "Captura de pantalla de Medically: consultas médicas y notas de síntomas"
+          "caption": "Laboratorio",
+          "alt": "Captura de Medically: la lista de resultados y un perfil tiroideo, con el título “Cada resultado, fácil de encontrar.”"
+        },
+        {
+          "caption": "Valores",
+          "alt": "Captura de Medically: un valor de laboratorio en una línea de dos años, con el título “Tus números a lo largo del tiempo.”"
         },
         {
           "caption": "Medicamentos",
-          "alt": "Captura de pantalla de Medically: un medicamento con su dosis y horario"
+          "alt": "Captura de Medically: la lista de medicamentos y una receta llenada desde el papel, con el título “Del papel a tu lista.”"
         },
         {
-          "caption": "Padecimientos",
-          "alt": "Captura de pantalla de Medically: registros vinculados a un padecimiento"
+          "caption": "Línea del tiempo",
+          "alt": "Captura de Medically: la línea del tiempo y el calendario, con el título “Mira qué pasó y cuándo.”"
         },
         {
-          "caption": "Perfil",
-          "alt": "Captura de pantalla de Medically: el perfil de salud con tipo de sangre y alergias"
+          "caption": "Tu próxima consulta",
+          "alt": "Captura de Medically: preguntas para el médico y el resumen de una página, con el título “Llega con todo preparado.”"
+        },
+        {
+          "caption": "Muéstralo a un médico",
+          "alt": "Captura de Medically: elegir qué registros puede ver un médico, con el título “Muestra solo lo que elijas.”"
+        },
+        {
+          "caption": "Privacidad",
+          "alt": "Captura de Medically: sin cuenta, sin internet, sin anuncios ni rastreo, bloqueo con Face ID y respaldos cifrados, con el título “Privado desde el principio.”"
         }
       ],
       "privacy": {
-        "updated": "2026-10-06",
+        "updated": "2026-12-24",
         "summary": [
-          "Medically no recopila ningún dato. Tus expedientes de salud nunca me llegan a mí ni a ningún servidor.",
-          "Todo se guarda en tu dispositivo, y puedes bloquear la app con Face ID o tu código.",
-          "El dictado se transcribe en tu dispositivo, y la grabación se borra justo después.",
-          "Tus registros salen de tu dispositivo solo cuando tú los compartes, exportas o respaldas."
+          "Medically no recopila ningún dato. Tus registros nunca me llegan a mí ni a ningún servidor.",
+          "Los registros se guardan en tu dispositivo y quedan fuera de sus respaldos en iCloud y en la computadora.",
+          "Los registros salen de tu dispositivo solo cuando tú lo decides: al mostrarlos a un médico, copiarlos a un dispositivo de tu confianza, exportarlos o guardar un respaldo.",
+          "Los respaldos se cifran con una contraseña que tú eliges."
         ],
         "glance": [
           {
@@ -281,11 +295,15 @@
           },
           {
             "label": "Dónde están los datos",
-            "value": "Solo en tu dispositivo"
+            "value": "En tu dispositivo"
+          },
+          {
+            "label": "Se comparte con",
+            "value": "Solo con quien elijas"
           },
           {
             "label": "Cuenta",
-            "value": "No se necesita"
+            "value": "No hace falta"
           },
           {
             "label": "Internet",
@@ -309,83 +327,96 @@
           },
           {
             "id": "on-your-device",
-            "title": "Lo que se queda en tu dispositivo",
+            "title": "Qué se queda en tu dispositivo",
             "paragraphs": [
-              "Medically guarda en tu dispositivo los registros que creas:"
+              "Medically guarda en tu dispositivo lo que agregas:"
             ],
             "items": [
-              "Resultados de laboratorio y otros archivos que importas, con sus etiquetas.",
-              "Consultas, notas de síntomas y texto dictado.",
-              "Medicamentos y recetas, con dosis, presentación, horario y fechas.",
-              "Padecimientos y los registros vinculados a ellos.",
-              "Tu perfil de salud: fecha de nacimiento, sexo, tipo de sangre, historial de estatura y peso, alergias y contacto de emergencia.",
-              "Ajustes de la app, como si el bloqueo de la app está activado."
+              "Personas, condiciones, medicamentos, recetas, resultados, consultas, síntomas y notas.",
+              "Los archivos que importas o escaneas.",
+              "Tu perfil: fecha de nacimiento, sexo, tipo de sangre, estatura, peso, alergias y contacto de emergencia.",
+              "Los ajustes de la app, como el bloqueo y los recordatorios. Un recordatorio nunca muestra el nombre del medicamento."
             ]
           },
           {
             "id": "storage",
             "title": "Cómo se guarda",
             "paragraphs": [
-              "Los archivos importados se guardan con la protección de archivos más fuerte de iOS, así que no se pueden leer mientras tu dispositivo está bloqueado. También aparecen en la carpeta de Medically en la app Archivos de tu dispositivo.",
-              "Esta información se incluye en los respaldos de tu propio dispositivo (por ejemplo, el respaldo de iCloud, si lo tienes activado), que Apple maneja según su propia política de privacidad. Medically no la sincroniza con ningún otro lugar."
+              "Tu dispositivo cifra los registros y archivos mientras está bloqueado. No aparecen en la app Archivos y quedan fuera de los respaldos del dispositivo en iCloud y en la computadora.",
+              "Por eso, si pierdes el dispositivo pierdes los registros, a menos que hayas guardado un respaldo de Medically o los hayas copiado a otro dispositivo."
             ]
           },
           {
             "id": "apple-health",
-            "title": "La app Salud",
+            "title": "Apple Salud",
             "paragraphs": [
-              "Si lo permites, Medically lee tu fecha de nacimiento, sexo, tipo de sangre, estatura y peso de la app Salud para llenar tu perfil. Solo lee; nunca escribe en la app Salud.",
-              "Los datos de salud se usan solo dentro de la app. Nunca se usan para publicidad y nunca se comparten con nadie. Puedes desactivar el acceso en cualquier momento en Ajustes › Privacidad y seguridad › Salud."
+              "Si lo permites, Medically lee tu fecha de nacimiento, sexo, tipo de sangre, estatura y peso de Apple Salud para llenar tu perfil. Nunca escribe en Apple Salud.",
+              "Esta información nunca se usa para publicidad, y nadie la recibe a menos que tú decidas mostrarla o enviarla. Puedes quitar el acceso en cualquier momento en Configuración › Privacidad y seguridad › Salud."
             ]
           },
           {
             "id": "permissions",
             "title": "Permisos",
             "paragraphs": [
-              "Medically pide cada permiso solo cuando usas la función que lo necesita. Puedes cambiarlos en cualquier momento en Ajustes de tu dispositivo."
+              "Medically pide cada permiso solo cuando usas la función que lo necesita. Puedes cambiarlos en cualquier momento en la app Configuración."
             ],
             "items": [
-              "Cámara: para escanear resultados de laboratorio en papel con el escáner de documentos.",
-              "Micrófono: para dictar notas. Un modelo de voz integrado en la app transcribe el audio en tu dispositivo, y la grabación se borra en cuanto se transcribe.",
-              "Contactos: para elegir un contacto de emergencia. Medically usa solo el contacto que eliges.",
-              "Face ID: para desbloquear la app cuando el bloqueo de la app está activado.",
-              "Salud: acceso de solo lectura, como se describe arriba.",
-              "Fotos: cuando importas desde Fotos, iOS muestra un selector y Medically recibe solo las fotos que seleccionas."
+              "Cámara: para escanear resultados y recetas.",
+              "Micrófono: para dictar notas. Un modelo de voz incluido en la app convierte el audio en texto en tu dispositivo, y la grabación se elimina enseguida.",
+              "Red local: para conectarse con el dispositivo de un médico cercano o uno de tu confianza, solo cuando tú lo inicias.",
+              "Notificaciones: para los recordatorios de medicamentos.",
+              "Face ID: para desbloquear Medically cuando el bloqueo está activado.",
+              "Salud: solo lectura, como se explica arriba.",
+              "Fotos y contactos: iOS muestra su propio selector y Medically recibe solo lo que eliges."
+            ]
+          },
+          {
+            "id": "nearby",
+            "title": "Mostrar registros a un médico y copiarlos a otro dispositivo",
+            "paragraphs": [
+              "Los dispositivos cercanos se conectan directamente entre sí, con cifrado, y nada pasa por internet ni por un servidor. Tú eliges los registros cada vez, y ambas personas confirman un código."
+            ],
+            "items": [
+              "Un médico ve los registros hasta que se acabe el tiempo o termines la visita. Medically no guarda nada en el dispositivo del médico y oculta los registros en capturas y grabaciones, pero ninguna app puede impedir una foto tomada con otra cámara.",
+              "Un dispositivo de tu confianza conserva los registros que le copias. No puedes retirarlos desde aquí."
             ]
           },
           {
             "id": "sharing",
-            "title": "Compartir, exportaciones y respaldos",
+            "title": "Exportaciones y respaldos",
             "paragraphs": [
-              "Tus registros salen de tu dispositivo solo cuando tú eliges enviarlos:"
-            ],
-            "items": [
-              "Compartir: puedes compartir un registro, o todo lo vinculado a un padecimiento, como texto y archivos desde el menú Compartir de iOS. Medically muestra un aviso primero. A dónde va después depende de la app o la persona que elijas.",
-              "Archivos de respaldo: en Ajustes puedes crear un archivo .medicallybackup completo. Este archivo no está cifrado, así que cualquiera que lo obtenga puede leer tus registros. Guárdalo en un lugar privado, como tu propio iCloud Drive o una computadora de confianza.",
-              "Restaurar un respaldo reemplaza todos los datos que hay en la app en ese momento."
+              "Al exportar se abre el menú Compartir de iOS y tú decides a dónde va. Los PDF y archivos exportados no están cifrados.",
+              "Los respaldos se cifran con tu contraseña. Yo no puedo recuperar esa contraseña. Los respaldos hechos con versiones muy antiguas no estaban cifrados, así que elimina los que ya no necesites."
             ]
           },
           {
             "id": "deleting",
-            "title": "Borrar tus datos",
+            "title": "Eliminar tus datos",
             "items": [
-              "Borra un registro o archivo adjunto individual dentro de la app.",
-              "Borra la app Medically para eliminar todos sus datos de tu dispositivo.",
-              "Borra cualquier archivo de respaldo que hayas exportado, ya que son copias aparte."
+              "Elimina un registro, una persona, o todo a la vez en Configuración › Eliminar todo.",
+              "Al eliminar la app también se elimina todo lo que contiene.",
+              "Las copias que exportaste o enviaste a otro dispositivo se eliminan allí."
+            ]
+          },
+          {
+            "id": "contact",
+            "title": "Contactarme",
+            "paragraphs": [
+              "Si me escribes, uso tu mensaje solo para responderte y para corregir problemas. Por favor, no envíes expedientes médicos."
             ]
           },
           {
             "id": "medical-advice",
             "title": "No es consejo médico",
             "paragraphs": [
-              "Medically te ayuda a llevar tus registros. No diagnostica, no trata ni da consejos médicos. Siempre consulta a un profesional de la salud sobre tu salud."
+              "Medically te ayuda a guardar registros. No interpreta, diagnostica ni trata, no da consejos médicos y no es un dispositivo médico. Consulta siempre a un profesional de la salud."
             ]
           },
           {
             "id": "children",
             "title": "Niños",
             "paragraphs": [
-              "Medically no recopila información personal de nadie, incluidos niños menores de 13 años."
+              "Medically no recopila información personal de nadie, incluidos los niños menores de 13 años. Un padre o una madre puede guardar los registros de su hijo en su propio dispositivo."
             ]
           },
           {
@@ -399,24 +430,36 @@
       },
       "faq": [
         {
-          "question": "¿Medically se sincroniza entre mi iPhone y mi iPad?",
-          "answer": "No. Medically no tiene sincronización. Para pasar tus registros, haz un respaldo en Ajustes y restáuralo en el otro dispositivo."
+          "question": "¿Medically puede explicar mis análisis?",
+          "answer": "No. Medically guarda y organiza tus registros. No dice si un número está bien o mal. Pregúntale a tu médico."
         },
         {
-          "question": "¿El archivo de respaldo está cifrado?",
-          "answer": "No. Cualquiera que tenga el archivo puede leerlo. Guárdalo en un lugar privado y borra las copias que ya no necesites."
+          "question": "¿Medically se sincroniza entre mis dispositivos?",
+          "answer": "No por su cuenta. Configuración › Sincronizar con un dispositivo de confianza copia los registros que elijas a un dispositivo que esté a tu lado. Lo inicias en ambos dispositivos cada vez."
         },
         {
-          "question": "¿Por qué Medically pide acceso al micrófono?",
-          "answer": "Solo para dictar notas. La voz se convierte en texto en tu dispositivo y la grabación se borra justo después."
+          "question": "¿Qué pasa si pierdo mi dispositivo?",
+          "answer": "Los registros no están en iCloud, así que para recuperarlos necesitas un respaldo de Medically o una copia en otro dispositivo. Guárdalo en Configuración › Respaldo."
         },
         {
-          "question": "¿Medically puede explicar mis resultados de laboratorio?",
-          "answer": "No. Medically guarda y organiza tus registros. Pide a un profesional de la salud que los interprete."
+          "question": "Olvidé la contraseña de mi respaldo. ¿La puedes recuperar?",
+          "answer": "No. Nadie puede abrir un respaldo sin su contraseña. Si todavía tienes tus registros, guarda uno nuevo."
         },
         {
-          "question": "¿Cómo borro todo?",
-          "answer": "Borra la app. Todavía no hay un botón para borrar todo de una vez. También borra cualquier archivo de respaldo que hayas exportado."
+          "question": "¿Un médico puede quedarse con mis registros?",
+          "answer": "Medically no guarda nada en el dispositivo del médico y oculta los registros en las capturas de pantalla. No puede impedir que alguien tome una foto con otra cámara o apunte algo."
+        },
+        {
+          "question": "¿Por qué no encuentro el otro dispositivo?",
+          "answer": "Abre Medically en ambos dispositivos, activa Wi-Fi y Bluetooth, y permite el acceso en Configuración › Privacidad y seguridad › Red local. No hace falta internet."
+        },
+        {
+          "question": "Una receta se leyó mal. ¿Qué hago?",
+          "answer": "Toca el medicamento para corregirlo antes de guardar. Sigue siempre el papel y a tu médico, no el texto leído."
+        },
+        {
+          "question": "¿Cómo elimino todo?",
+          "answer": "Configuración › Eliminar todo. Elimina también los respaldos o archivos que exportaste."
         }
       ]
     },
@@ -882,6 +925,240 @@
         {
           "question": "¿Por qué no me llegó mi resumen diario?",
           "answer": "Revisa que las notificaciones estén permitidas para I Sell en Ajustes de iOS. Los resúmenes se programan con un par de semanas de anticipación, así que abre la app de vez en cuando para que te sigan llegando."
+        }
+      ]
+    },
+    {
+      "slug": "minutey",
+      "tagline": "Notas de reuniones, escritas en tu dispositivo.",
+      "description": [
+        "Minutey graba reuniones, clases y entrevistas y las convierte en texto mientras la gente habla. Muestra quién dijo qué, traduce al momento y escribe un resumen al final.",
+        "Todo se procesa en tu dispositivo. No hay cuenta ni servidor, y tus grabaciones se quedan contigo salvo que las compartas. La interfaz está en inglés."
+      ],
+      "category": "Productividad",
+      "platforms": [
+        {
+          "device": "iphone",
+          "requires": "iOS 27.0 o posterior"
+        },
+        {
+          "device": "ipad",
+          "requires": "iPadOS 27.0 o posterior"
+        },
+        {
+          "device": "apple-watch",
+          "requires": "watchOS 26.0 o posterior"
+        }
+      ],
+      "features": [
+        "Transcripción en vivo en más de 20 idiomas, o detección automática del idioma",
+        "Voces identificadas a las que puedes poner nombre, con reproducción desde cualquier frase",
+        "Traducción en vivo, persona por persona",
+        "Resúmenes con decisiones, tareas y riesgos, o en un formato que escribes tú",
+        "Nombres mal oídos que se corrigen una vez para todo el proyecto",
+        "Grabación y momentos marcados desde el Apple Watch",
+        "Importación de archivos de audio y video"
+      ],
+      "screenshots": [
+        {
+          "caption": "Grabar",
+          "alt": "Captura de pantalla de Minutey: los proyectos y la grabadora con transcripción y traducción en vivo, bajo el titular “Every meeting, on the record.”"
+        },
+        {
+          "caption": "Transcripción en vivo",
+          "alt": "Captura de pantalla de Minutey: una grabación en curso, con lo que dice cada persona convertido en texto, bajo el titular “Watch the words come in.”"
+        },
+        {
+          "caption": "Voces",
+          "alt": "Captura de pantalla de Minutey: una transcripción guardada con Ana, Ben y Chloe, cada quien con su color, bajo el titular “See who said what.”"
+        },
+        {
+          "caption": "Traducción en vivo",
+          "alt": "Captura de pantalla de Minutey: una transcripción en vivo en inglés sobre su traducción al español, bajo el titular “Follow along in your language.”"
+        },
+        {
+          "caption": "Resumen",
+          "alt": "Captura de pantalla de Minutey: un resumen con decisiones, tareas y riesgos, bajo el titular “Leave with the notes done.”"
+        },
+        {
+          "caption": "Palabras mal oídas",
+          "alt": "Captura de pantalla de Minutey: el nombre Linen corregido a Lino en todo el proyecto, bajo el titular “Fix a name once. It stays fixed.”"
+        },
+        {
+          "caption": "Apple Watch",
+          "alt": "Captura de pantalla de Minutey: el Apple Watch grabando con dos momentos marcados, junto a la sesión en el iPhone, bajo el titular “Record from your wrist.”"
+        },
+        {
+          "caption": "Privacidad",
+          "alt": "Captura de pantalla de Minutey: sin nube, funciona sin conexión, sin cuenta y sin rastreo, bajo el titular “What you say stays with you.”"
+        }
+      ],
+      "privacy": {
+        "updated": "2026-12-24",
+        "summary": [
+          "Minutey no recopila ningún dato. No puedo oír tus grabaciones ni leer tus transcripciones.",
+          "Las grabaciones, transcripciones, traducciones y resúmenes se crean y se guardan en tus dispositivos.",
+          "Internet se usa para descargar modelos e idiomas de traducción, no para procesar lo que grabas.",
+          "No hay cuentas, anuncios, análisis ni rastreo.",
+          "Algo sale de tus dispositivos solo cuando lo compartes, haces un respaldo del dispositivo o me escribes."
+        ],
+        "glance": [
+          {
+            "label": "Datos recopilados",
+            "value": "Ninguno"
+          },
+          {
+            "label": "Rastreo",
+            "value": "Ninguno"
+          },
+          {
+            "label": "Dónde están los datos",
+            "value": "En tus dispositivos"
+          },
+          {
+            "label": "Cuenta",
+            "value": "No se necesita"
+          },
+          {
+            "label": "Internet",
+            "value": "Solo para descargar modelos"
+          }
+        ],
+        "sections": [
+          {
+            "id": "who",
+            "title": "De quién es esta política",
+            "paragraphs": [
+              "Minutey está hecha por GenarApps, un desarrollador independiente. Esta política explica qué pasa con tu información cuando usas Minutey en iPhone, iPad y Apple Watch. “Yo” en esta política se refiere al desarrollador."
+            ]
+          },
+          {
+            "id": "information-collected",
+            "title": "Información que recopilo",
+            "paragraphs": [
+              "Ninguna. Minutey no tiene cuentas ni servidores, y no contiene herramientas de análisis, publicidad ni reporte de fallos.",
+              "Si activaste Compartir con desarrolladores de apps en los ajustes de Análisis de tu dispositivo, Apple puede compartir conmigo reportes de fallos anónimos. Apple los maneja según su propia política de privacidad, y puedes desactivarlo en cualquier momento."
+            ]
+          },
+          {
+            "id": "on-your-device",
+            "title": "Lo que se queda en tus dispositivos",
+            "paragraphs": [
+              "Para funcionar, Minutey guarda esta información en tu dispositivo:"
+            ],
+            "items": [
+              "El audio que grabas o importas.",
+              "Transcripciones, nombres de las voces, traducciones, resúmenes y momentos marcados.",
+              "Proyectos, carpetas, el contexto que escribes para ellos y las palabras que corregiste.",
+              "Tus ajustes y los modelos que descargaste."
+            ]
+          },
+          {
+            "id": "processing",
+            "title": "Cómo se procesan las grabaciones",
+            "paragraphs": [
+              "La transcripción, la identificación de voces y los resúmenes funcionan en tu dispositivo, con modelos que descargas o modelos incluidos en iOS, como Apple Intelligence. La traducción usa la función Traducción de Apple con idiomas descargados en tu dispositivo.",
+              "La identificación de voces distingue las voces de una misma grabación. Minutey no guarda huellas de voz ni reconoce a una persona de una grabación a otra.",
+              "Las transcripciones y los resúmenes vienen de modelos de IA y pueden estar equivocados. Compáralos con la grabación."
+            ]
+          },
+          {
+            "id": "downloads",
+            "title": "Descargas",
+            "paragraphs": [
+              "Cuando descargas un modelo, Minutey lo obtiene de Hugging Face, un servicio que aloja modelos. Como cualquier sitio web, Hugging Face puede ver tu dirección IP y qué archivo se pidió, y lo maneja según su propia política de privacidad. Apple proporciona los idiomas de traducción. Nada de lo que grabas o escribes forma parte de estas solicitudes.",
+              "Después, Minutey funciona sin conexión."
+            ]
+          },
+          {
+            "id": "watch",
+            "title": "Apple Watch",
+            "paragraphs": [
+              "Una grabación hecha en el Apple Watch se envía a tu propio iPhone por la conexión de Apple entre los dos dispositivos. El reloj borra su audio cuando el iPhone ya lo tiene. El iPhone devuelve el estado y una vista previa breve del resumen."
+            ]
+          },
+          {
+            "id": "backups",
+            "title": "Respaldos",
+            "paragraphs": [
+              "Tus grabaciones y textos se incluyen en los respaldos de tu propio dispositivo (por ejemplo, el respaldo de iCloud, si lo tienes activado), que Apple maneja según su propia política de privacidad. Los modelos descargados no se incluyen."
+            ]
+          },
+          {
+            "id": "permissions",
+            "title": "Permisos",
+            "paragraphs": [
+              "Minutey pide un permiso:"
+            ],
+            "items": [
+              "Micrófono: para grabar cuando pulsas Record. La grabación continúa si la pantalla se bloquea o cambias de app, hasta que la detienes."
+            ]
+          },
+          {
+            "id": "sharing",
+            "title": "Compartir",
+            "paragraphs": [
+              "Puedes compartir el audio, las transcripciones y los resúmenes con la hoja de compartir. Tú eliges qué enviar y a quién, y la app o persona que lo recibe se encarga a partir de ahí."
+            ]
+          },
+          {
+            "id": "other-people",
+            "title": "Grabar a otras personas",
+            "paragraphs": [
+              "Las grabaciones pueden contener voces de otras personas. Pídeles permiso antes. En muchos lugares la ley lo exige."
+            ]
+          },
+          {
+            "id": "deleting",
+            "title": "Borrar tus datos",
+            "paragraphs": [
+              "Borra una sesión, carpeta o proyecto en la app para borrar su audio y sus textos. Al eliminar Minutey se borra todo lo que guardó en ese dispositivo."
+            ]
+          },
+          {
+            "id": "contact",
+            "title": "Contactarme",
+            "paragraphs": [
+              "Si me escribes un correo, recibo tu dirección y lo que escribas o adjuntes, y lo uso solo para responderte. No envíes grabaciones de otras personas."
+            ]
+          },
+          {
+            "id": "changes",
+            "title": "Cambios a esta política",
+            "paragraphs": [
+              "Si Minutey cambia cómo maneja la información, actualizaré esta página y la fecha de arriba."
+            ]
+          }
+        ]
+      },
+      "faq": [
+        {
+          "question": "¿Necesito conexión a internet?",
+          "answer": "Solo para descargar los modelos: unos 145 MB para el modelo de transcripción estándar, más las funciones opcionales que elijas. Después, Minutey funciona sin conexión."
+        },
+        {
+          "question": "¿Por qué está bloqueada la tecla Record?",
+          "answer": "Minutey carga los modelos antes de dejarte grabar, para no perder las primeras palabras. Tarda unos segundos, y más la primera vez después de una descarga."
+        },
+        {
+          "question": "¿Por qué no puedo hacer un resumen?",
+          "answer": "Los resúmenes necesitan Apple Intelligence activado, o un modelo de resumen descargado en Settings > Models. El más pequeño ocupa unos 660 MB y necesita un dispositivo con al menos 4 GB de memoria."
+        },
+        {
+          "question": "La transcripción escribe mal un nombre. ¿Qué puedo hacer?",
+          "answer": "Abre la sesión, toca Fix a Misheard Word, selecciona la palabra y escribe la correcta. Elige Whole Project para usarla también en las demás grabaciones del proyecto."
+        },
+        {
+          "question": "¿Puedo obtener una transcripción más precisa?",
+          "answer": "Elige el idioma en vez de detectarlo, acerca el dispositivo a las personas que hablan o descarga un modelo de transcripción más grande en Settings > Models."
+        },
+        {
+          "question": "¿Graba llamadas telefónicas?",
+          "answer": "No. Minutey graba con el micrófono de tu iPhone, iPad o Apple Watch, y iOS no le permite grabar llamadas."
+        },
+        {
+          "question": "¿Puedo grabar solo con mi Apple Watch?",
+          "answer": "Sí. La grabación se queda en el reloj hasta que tu iPhone esté disponible, y entonces tu iPhone la transcribe."
         }
       ]
     }
