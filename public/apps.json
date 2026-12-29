@@ -1239,6 +1239,268 @@
           "answer": "Yes. The recording stays on the watch until your iPhone is available, and your iPhone then transcribes it."
         }
       ]
+    },
+    {
+      "slug": "moneely",
+      "name": "Moneely",
+      "tagline": "See what is left of your month.",
+      "description": [
+        "Moneely shows your month in one number: what came in, less what went out. Write down an expense in a few seconds, or tell the assistant by text or in a spoken call. It asks before it saves anything.",
+        "There is no account and no bank login. Your entries stay on your devices and in your own iCloud, and the assistant runs on your device. Moneely keeps track of your money. It doesn’t give financial advice."
+      ],
+      "accent": "mint",
+      "status": "coming-soon",
+      "version": "1.0",
+      "category": "Finance",
+      "languages": [
+        "English",
+        "Spanish"
+      ],
+      "platforms": [
+        {
+          "device": "iphone",
+          "requires": "iOS 27.0 or later"
+        },
+        {
+          "device": "ipad",
+          "requires": "iPadOS 27.0 or later"
+        }
+      ],
+      "features": [
+        "An assistant that adds entries and answers questions about your money, by text or in a call",
+        "What is really left, with the bills and subscriptions still to come taken off",
+        "A calculator inside the amount, to split a bill or add up receipts",
+        "Savings goals for the money a month leaves",
+        "Search across every month, with totals",
+        "CSV import from your bank or another app, and CSV export",
+        "Widgets, Siri and Shortcuts",
+        "Multiple themes with their own colors and app icons, unlocked with months of use or bought"
+      ],
+      "icon": "/apps/moneely/icon.png",
+      "screenshots": [
+        {
+          "src": "/apps/moneely/screenshots/01.png",
+          "caption": "Your month",
+          "alt": "Moneely screenshot: the month with $2,375 left, what came in and what went out, under the headline “Your month in one number.”"
+        },
+        {
+          "src": "/apps/moneely/screenshots/02.png",
+          "caption": "Assistant",
+          "alt": "Moneely screenshot: the assistant asking whether to add $24 for tacos, with Yes and No, next to a spoken call, under the headline “Say what you spent.”"
+        },
+        {
+          "src": "/apps/moneely/screenshots/03.png",
+          "caption": "Really left",
+          "alt": "Moneely screenshot: what is left after the payments still to come, next to the recurring payments, under the headline “Know what’s really left.”"
+        },
+        {
+          "src": "/apps/moneely/screenshots/04.png",
+          "caption": "Goals",
+          "alt": "Moneely screenshot: three savings goals with their progress, and money being moved to one, under the headline “Give what’s left a goal.”"
+        },
+        {
+          "src": "/apps/moneely/screenshots/05.png",
+          "caption": "Quick entry",
+          "alt": "Moneely screenshot: a new expense with 96.40 ÷ 4 worked out in the amount, under the headline “Split the bill as you type.”"
+        },
+        {
+          "src": "/apps/moneely/screenshots/06.png",
+          "caption": "Search",
+          "alt": "Moneely screenshot: every taco entry across the months, with the total, under the headline “All the tacos, all the months.”"
+        },
+        {
+          "src": "/apps/moneely/screenshots/07.png",
+          "caption": "Themes",
+          "alt": "Moneely screenshot: the same month drawn in several themes, under the headline “One app, multiple themes.”"
+        },
+        {
+          "src": "/apps/moneely/screenshots/08.png",
+          "caption": "Colors",
+          "alt": "Moneely screenshot: the default theme in different colors, under the headline “One theme, different colors.”"
+        },
+        {
+          "src": "/apps/moneely/screenshots/09.png",
+          "caption": "Privacy",
+          "alt": "Moneely screenshot: no ads, no sign-up, no bank login and an assistant that runs on the device, under the headline “Your money. Your business.”"
+        }
+      ],
+      "supportEmail": "elitegentro@gmail.com",
+      "links": {},
+      "privacy": {
+        "updated": "2026-12-28",
+        "summary": [
+          "Moneely doesn’t collect any data. I can’t see your entries, your goals or your conversations.",
+          "Your entries are stored on your devices and, if you use iCloud, in your own private iCloud database.",
+          "The assistant runs on your device. What you type or say to it isn’t sent to a server.",
+          "There are no accounts, bank connections, ads, analytics or tracking.",
+          "The internet is used for iCloud sync, optional downloads and theme purchases."
+        ],
+        "glance": [
+          {
+            "label": "Data collected",
+            "value": "None"
+          },
+          {
+            "label": "Tracking",
+            "value": "None"
+          },
+          {
+            "label": "Where data lives",
+            "value": "On your devices and in your iCloud"
+          },
+          {
+            "label": "Account",
+            "value": "Not needed"
+          },
+          {
+            "label": "Internet",
+            "value": "For iCloud, downloads and purchases"
+          }
+        ],
+        "sections": [
+          {
+            "id": "who",
+            "title": "Who this policy is from",
+            "paragraphs": [
+              "Moneely is made by GenarApps, an independent developer. This policy explains what happens to your information when you use Moneely on iPhone and iPad. “I” in this policy means the developer."
+            ]
+          },
+          {
+            "id": "information-collected",
+            "title": "Information I collect",
+            "paragraphs": [
+              "None. Moneely has no accounts and I run no server for it. It contains no analytics, advertising or crash-reporting tools, and it doesn’t connect to your bank.",
+              "If you’ve turned on Share With App Developers in your device’s Analytics settings, Apple may share anonymous crash reports with me. Apple handles that under its own privacy policy, and you can turn it off at any time."
+            ]
+          },
+          {
+            "id": "on-your-device",
+            "title": "What Moneely stores",
+            "paragraphs": [
+              "To work, Moneely saves this information on your device:"
+            ],
+            "items": [
+              "Entries: amounts, names, dates and categories.",
+              "Recurring payments, savings goals and the money you moved to them.",
+              "The months in which you opened the app and the themes you unlocked or bought.",
+              "Your conversation with the assistant.",
+              "Your settings, a summary of the month for the widgets, and any models you downloaded."
+            ]
+          },
+          {
+            "id": "icloud",
+            "title": "iCloud sync",
+            "paragraphs": [
+              "If you’re signed in to iCloud, your entries, categories, recurring payments, goals and themes sync between your devices through your private iCloud database. I have no access to it. Apple handles it under its own privacy policy.",
+              "Your conversation with the assistant isn’t part of this sync. It may be included in your device’s own backups."
+            ]
+          },
+          {
+            "id": "assistant",
+            "title": "The assistant",
+            "paragraphs": [
+              "The assistant reads your entries to answer you, and it does so on your device, with Apple Intelligence’s on-device model or with a model you download. During a call, your speech is turned into text on your device and the audio isn’t kept.",
+              "The assistant can make mistakes. Nothing it proposes is saved until you say yes."
+            ]
+          },
+          {
+            "id": "downloads",
+            "title": "Downloads",
+            "paragraphs": [
+              "Language models and Whisper speech models are optional and come from Hugging Face, a service that hosts models. Like any website, Hugging Face can see your IP address and which file was requested, and handles that under its own privacy policy. Apple provides the natural voice and its own speech models. Your entries and conversations are never part of these requests."
+            ]
+          },
+          {
+            "id": "purchases",
+            "title": "Purchases",
+            "paragraphs": [
+              "You can buy themes through the App Store. Apple processes the payment. I don’t receive your name or your payment details."
+            ]
+          },
+          {
+            "id": "permissions",
+            "title": "Permissions",
+            "paragraphs": [
+              "Moneely asks for a permission only when you use the feature that needs it:"
+            ],
+            "items": [
+              "Microphone: to hear you during a call with the assistant.",
+              "Notifications: to send the reminders you turn on.",
+              "Face ID: to unlock the app, if you turn on the lock. Moneely never receives your face data."
+            ]
+          },
+          {
+            "id": "siri-widgets",
+            "title": "Siri and widgets",
+            "paragraphs": [
+              "If you add an entry with Siri, Apple processes your request under its own privacy policy. Widgets show amounts on your Home Screen or Lock Screen. You can hide the amounts in More > Privacy."
+            ]
+          },
+          {
+            "id": "files",
+            "title": "Importing and exporting files",
+            "paragraphs": [
+              "Moneely reads a CSV file only when you choose it. An exported CSV file isn’t protected, so anyone who gets it can read it. You choose where it goes."
+            ]
+          },
+          {
+            "id": "deleting",
+            "title": "Deleting your data",
+            "paragraphs": [
+              "You can delete entries, recurring payments and goals in the app, and clear the conversation with the trash button in the assistant.",
+              "Deleting Moneely removes what it stored on that device. To delete the copy in iCloud too, open the iOS Settings app, go to your name > iCloud, open your storage and delete Moneely’s data there."
+            ]
+          },
+          {
+            "id": "contact",
+            "title": "Contacting me",
+            "paragraphs": [
+              "If you email me, I receive your address and what you write or attach, and I use it only to answer you. Please don’t send bank details or files with your entries."
+            ]
+          },
+          {
+            "id": "changes",
+            "title": "Changes to this policy",
+            "paragraphs": [
+              "If Moneely changes how it handles information, I’ll update this page and the date at the top."
+            ]
+          }
+        ]
+      },
+      "faq": [
+        {
+          "question": "Does Moneely connect to my bank?",
+          "answer": "No. You write your entries down, or import a CSV file you exported from your bank in More > Import and export."
+        },
+        {
+          "question": "Do I need Apple Intelligence?",
+          "answer": "Not for the ledger. The assistant needs Apple Intelligence turned on, or a language model downloaded in More > Assistant. The smallest one is about 660 MB and needs a device with at least 4 GB of memory."
+        },
+        {
+          "question": "Can the assistant change my entries without asking?",
+          "answer": "No. It shows what it wants to add, change or delete, and nothing is saved until you say yes."
+        },
+        {
+          "question": "What does “really left” mean?",
+          "answer": "It is what is left now, less the recurring payments still to come this month. Income you expect is shown but not counted until it arrives."
+        },
+        {
+          "question": "How do I unlock themes and colors?",
+          "answer": "With the calendar months in which you open the app, or by buying a theme, which includes its colors. Entries you add to past months don’t count."
+        },
+        {
+          "question": "I bought a theme and it’s missing. What can I do?",
+          "answer": "Open More > Themes and icon and tap Restore purchases, with the same Apple Account you bought it with."
+        },
+        {
+          "question": "My iPhone and iPad show different entries. Why?",
+          "answer": "Check that both are signed in to the same iCloud account and online. More > About shows whether iCloud sync is on."
+        },
+        {
+          "question": "I imported the wrong file. Can I undo it?",
+          "answer": "Yes. In More > Import and export, find the file under Imported files and tap Remove."
+        }
+      ]
     }
   ]
 }

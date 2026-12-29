@@ -1161,6 +1161,252 @@
           "answer": "Sí. La grabación se queda en el reloj hasta que tu iPhone esté disponible, y entonces tu iPhone la transcribe."
         }
       ]
+    },
+    {
+      "slug": "moneely",
+      "tagline": "Mira cuánto te queda del mes.",
+      "description": [
+        "Moneely te muestra el mes en un solo número: lo que entró menos lo que salió. Anota un gasto en unos segundos, o díselo al asistente por chat o en una llamada. Siempre pregunta antes de guardar algo.",
+        "No hay cuenta ni conexión con tu banco. Tus movimientos se quedan en tus dispositivos y en tu propio iCloud, y el asistente funciona en tu dispositivo. Moneely lleva la cuenta de tu dinero. No da asesoría financiera."
+      ],
+      "category": "Finanzas",
+      "languages": [
+        "Inglés",
+        "Español"
+      ],
+      "platforms": [
+        {
+          "device": "iphone",
+          "requires": "iOS 27.0 o posterior"
+        },
+        {
+          "device": "ipad",
+          "requires": "iPadOS 27.0 o posterior"
+        }
+      ],
+      "features": [
+        "Un asistente que anota movimientos y responde preguntas sobre tu dinero, por chat o en llamada",
+        "Lo que te queda de verdad, ya sin los pagos y suscripciones que faltan",
+        "Calculadora dentro del monto, para dividir una cuenta o sumar tickets",
+        "Metas de ahorro para el dinero que sobra del mes",
+        "Búsqueda en todos los meses, con totales",
+        "Importación de CSV de tu banco o de otra app, y exportación a CSV",
+        "Widgets, Siri y Atajos",
+        "Varios temas con sus propios colores e iconos de app, que se desbloquean con meses de uso o se compran"
+      ],
+      "screenshots": [
+        {
+          "caption": "Tu mes",
+          "alt": "Captura de pantalla de Moneely: el mes con $2,375 restantes, lo que entró y lo que salió, bajo el titular “Your month in one number.”"
+        },
+        {
+          "caption": "Asistente",
+          "alt": "Captura de pantalla de Moneely: el asistente pregunta si agrega $24 de tacos, con Yes y No, junto a una llamada, bajo el titular “Say what you spent.”"
+        },
+        {
+          "caption": "Lo que queda de verdad",
+          "alt": "Captura de pantalla de Moneely: lo que queda después de los pagos que faltan, junto a los pagos recurrentes, bajo el titular “Know what’s really left.”"
+        },
+        {
+          "caption": "Metas",
+          "alt": "Captura de pantalla de Moneely: tres metas de ahorro con su avance, y dinero que se pasa a una de ellas, bajo el titular “Give what’s left a goal.”"
+        },
+        {
+          "caption": "Captura rápida",
+          "alt": "Captura de pantalla de Moneely: un gasto nuevo con 96.40 ÷ 4 calculado en el mismo monto, bajo el titular “Split the bill as you type.”"
+        },
+        {
+          "caption": "Buscar",
+          "alt": "Captura de pantalla de Moneely: todos los movimientos de tacos de varios meses, con su total, bajo el titular “All the tacos, all the months.”"
+        },
+        {
+          "caption": "Temas",
+          "alt": "Captura de pantalla de Moneely: el mismo mes dibujado en varios temas, bajo el titular “One app, multiple themes.”"
+        },
+        {
+          "caption": "Colores",
+          "alt": "Captura de pantalla de Moneely: el tema inicial en distintos colores, bajo el titular “One theme, different colors.”"
+        },
+        {
+          "caption": "Privacidad",
+          "alt": "Captura de pantalla de Moneely: sin anuncios, sin registro, sin entrar a tu banco y con un asistente que funciona en el dispositivo, bajo el titular “Your money. Your business.”"
+        }
+      ],
+      "privacy": {
+        "updated": "2026-12-28",
+        "summary": [
+          "Moneely no recopila ningún dato. No puedo ver tus movimientos, tus metas ni tus conversaciones.",
+          "Tus movimientos se guardan en tus dispositivos y, si usas iCloud, en tu propia base de datos privada de iCloud.",
+          "El asistente funciona en tu dispositivo. Lo que le escribes o le dices no se envía a ningún servidor.",
+          "No hay cuentas, conexiones con bancos, anuncios, análisis ni rastreo.",
+          "Internet se usa para sincronizar con iCloud, para descargas opcionales y para comprar temas."
+        ],
+        "glance": [
+          {
+            "label": "Datos recopilados",
+            "value": "Ninguno"
+          },
+          {
+            "label": "Rastreo",
+            "value": "Ninguno"
+          },
+          {
+            "label": "Dónde están los datos",
+            "value": "En tus dispositivos y en tu iCloud"
+          },
+          {
+            "label": "Cuenta",
+            "value": "No se necesita"
+          },
+          {
+            "label": "Internet",
+            "value": "Para iCloud, descargas y compras"
+          }
+        ],
+        "sections": [
+          {
+            "id": "who",
+            "title": "De quién es esta política",
+            "paragraphs": [
+              "Moneely está hecha por GenarApps, un desarrollador independiente. Esta política explica qué pasa con tu información cuando usas Moneely en iPhone y iPad. “Yo” en esta política se refiere al desarrollador."
+            ]
+          },
+          {
+            "id": "information-collected",
+            "title": "Información que recopilo",
+            "paragraphs": [
+              "Ninguna. Moneely no tiene cuentas y yo no opero ningún servidor para ella. No contiene herramientas de análisis, publicidad ni reporte de fallos, y no se conecta con tu banco.",
+              "Si activaste Compartir con desarrolladores de apps en los ajustes de Análisis de tu dispositivo, Apple puede compartir conmigo reportes de fallos anónimos. Apple los maneja según su propia política de privacidad, y puedes desactivarlo en cualquier momento."
+            ]
+          },
+          {
+            "id": "on-your-device",
+            "title": "Lo que guarda Moneely",
+            "paragraphs": [
+              "Para funcionar, Moneely guarda esta información en tu dispositivo:"
+            ],
+            "items": [
+              "Movimientos: montos, nombres, fechas y categorías.",
+              "Pagos recurrentes, metas de ahorro y el dinero que pasaste a ellas.",
+              "Los meses en que abriste la app y los temas que desbloqueaste o compraste.",
+              "Tu conversación con el asistente.",
+              "Tus ajustes, un resumen del mes para los widgets y los modelos que descargaste."
+            ]
+          },
+          {
+            "id": "icloud",
+            "title": "Sincronización con iCloud",
+            "paragraphs": [
+              "Si iniciaste sesión en iCloud, tus movimientos, categorías, pagos recurrentes, metas y temas se sincronizan entre tus dispositivos con tu base de datos privada de iCloud. Yo no tengo acceso a ella. Apple la maneja según su propia política de privacidad.",
+              "Tu conversación con el asistente no forma parte de esta sincronización. Puede incluirse en los respaldos de tu propio dispositivo."
+            ]
+          },
+          {
+            "id": "assistant",
+            "title": "El asistente",
+            "paragraphs": [
+              "El asistente lee tus movimientos para responderte, y lo hace en tu dispositivo, con el modelo local de Apple Intelligence o con un modelo que descargas. Durante una llamada, tu voz se convierte en texto en tu dispositivo y el audio no se guarda.",
+              "El asistente puede equivocarse. Nada de lo que propone se guarda hasta que dices que sí."
+            ]
+          },
+          {
+            "id": "downloads",
+            "title": "Descargas",
+            "paragraphs": [
+              "Los modelos de lenguaje y los modelos de voz Whisper son opcionales y vienen de Hugging Face, un servicio que aloja modelos. Como cualquier sitio web, Hugging Face puede ver tu dirección IP y qué archivo se pidió, y lo maneja según su propia política de privacidad. Apple proporciona la voz natural y sus propios modelos de reconocimiento de voz. Tus movimientos y conversaciones nunca forman parte de estas solicitudes."
+            ]
+          },
+          {
+            "id": "purchases",
+            "title": "Compras",
+            "paragraphs": [
+              "Puedes comprar temas en el App Store. Apple procesa el pago. Yo no recibo tu nombre ni tus datos de pago."
+            ]
+          },
+          {
+            "id": "permissions",
+            "title": "Permisos",
+            "paragraphs": [
+              "Moneely pide un permiso solo cuando usas la función que lo necesita:"
+            ],
+            "items": [
+              "Micrófono: para oírte durante una llamada con el asistente.",
+              "Notificaciones: para enviarte los recordatorios que actives.",
+              "Face ID: para desbloquear la app, si activas el bloqueo. Moneely nunca recibe los datos de tu cara."
+            ]
+          },
+          {
+            "id": "siri-widgets",
+            "title": "Siri y widgets",
+            "paragraphs": [
+              "Si agregas un movimiento con Siri, Apple procesa tu solicitud según su propia política de privacidad. Los widgets muestran montos en la pantalla de inicio o en la de bloqueo. Puedes ocultarlos en Más > Privacidad."
+            ]
+          },
+          {
+            "id": "files",
+            "title": "Importar y exportar archivos",
+            "paragraphs": [
+              "Moneely lee un archivo CSV solo cuando tú lo eliges. Un archivo CSV exportado no está protegido, así que cualquiera que lo reciba puede leerlo. Tú eliges a dónde va."
+            ]
+          },
+          {
+            "id": "deleting",
+            "title": "Borrar tus datos",
+            "paragraphs": [
+              "Puedes borrar movimientos, pagos recurrentes y metas en la app, y borrar la conversación con el botón de la papelera en el asistente.",
+              "Al eliminar Moneely se borra lo que guardó en ese dispositivo. Para borrar también la copia de iCloud, abre la app Ajustes de iOS, entra en tu nombre > iCloud, abre tu almacenamiento y borra ahí los datos de Moneely."
+            ]
+          },
+          {
+            "id": "contact",
+            "title": "Contactarme",
+            "paragraphs": [
+              "Si me escribes un correo, recibo tu dirección y lo que escribas o adjuntes, y lo uso solo para responderte. No envíes datos bancarios ni archivos con tus movimientos."
+            ]
+          },
+          {
+            "id": "changes",
+            "title": "Cambios a esta política",
+            "paragraphs": [
+              "Si Moneely cambia cómo maneja la información, actualizaré esta página y la fecha de arriba."
+            ]
+          }
+        ]
+      },
+      "faq": [
+        {
+          "question": "¿Moneely se conecta con mi banco?",
+          "answer": "No. Tú anotas tus movimientos, o importas un archivo CSV que exportaste de tu banco en Más > Importar y exportar."
+        },
+        {
+          "question": "¿Necesito Apple Intelligence?",
+          "answer": "No para llevar tus cuentas. El asistente necesita Apple Intelligence activado, o un modelo de lenguaje descargado en Más > Asistente. El más pequeño ocupa unos 660 MB y necesita un dispositivo con al menos 4 GB de memoria."
+        },
+        {
+          "question": "¿El asistente puede cambiar mis movimientos sin preguntar?",
+          "answer": "No. Te muestra lo que quiere agregar, cambiar o borrar, y nada se guarda hasta que dices que sí."
+        },
+        {
+          "question": "¿Qué significa “lo que te queda de verdad”?",
+          "answer": "Es lo que queda ahora menos los pagos recurrentes que faltan este mes. Los ingresos que esperas se muestran, pero no se cuentan hasta que llegan."
+        },
+        {
+          "question": "¿Cómo desbloqueo temas y colores?",
+          "answer": "Con los meses del calendario en que abres la app, o al comprar un tema, que incluye sus colores. Los movimientos que agregas a meses pasados no cuentan."
+        },
+        {
+          "question": "Compré un tema y no aparece. ¿Qué puedo hacer?",
+          "answer": "Abre Más > Temas e icono y toca Restaurar compras, con la misma cuenta de Apple con la que lo compraste."
+        },
+        {
+          "question": "Mi iPhone y mi iPad muestran movimientos distintos. ¿Por qué?",
+          "answer": "Revisa que los dos usen la misma cuenta de iCloud y tengan conexión. Más > Acerca de muestra si la sincronización con iCloud está activa."
+        },
+        {
+          "question": "Importé el archivo equivocado. ¿Puedo deshacerlo?",
+          "answer": "Sí. En Más > Importar y exportar, busca el archivo en Archivos importados y toca Quitar."
+        }
+      ]
     }
   ]
 }

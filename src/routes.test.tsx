@@ -38,6 +38,7 @@ describe('home page', () => {
       '/apps/offlineplays',
       '/apps/isellsomething',
       '/apps/minutey',
+      '/apps/moneely',
     ])
     expect(screen.getAllByText('elitegentro@gmail.com').length).toBeGreaterThan(0)
     expect(document.title).toBe('GenarApps · Small apps, straight answers')
@@ -152,6 +153,7 @@ describe('Spanish pages', () => {
       '/es/apps/offlineplays',
       '/es/apps/isellsomething',
       '/es/apps/minutey',
+      '/es/apps/moneely',
     ])
     expect(document.documentElement.lang).toBe('es')
     expect(document.title).toBe('GenarApps · Apps pequeñas, respuestas claras')
