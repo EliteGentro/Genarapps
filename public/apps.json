@@ -745,7 +745,7 @@
         "There is no account, no ads and no analytics. Everything stays on your iPhone and works offline. Apple Maps, for address search and road distances, is optional and off until you turn it on."
       ],
       "accent": "sky",
-      "status": "coming-soon",
+      "status": "available",
       "version": "1.0",
       "category": "Business",
       "languages": [
@@ -812,7 +812,9 @@
         }
       ],
       "supportEmail": "elitegentro@gmail.com",
-      "links": {},
+      "links": {
+        "appStore": "https://apps.apple.com/mx/app/i-sell-something/id6831447652?l=en-GB"
+      },
       "privacy": {
         "updated": "2026-12-09",
         "summary": [
